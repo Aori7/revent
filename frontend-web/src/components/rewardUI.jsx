@@ -78,8 +78,6 @@ export function PointsStrip({ points, link = true }) {
         <strong>
           {points.toLocaleString()} <small>pts</small>
         </strong>
-
-        <small>Available for redemption</small>
       </span>
 
       {link && (

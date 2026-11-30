@@ -13,15 +13,15 @@ import {
     TrendingUp
 } from 'lucide-react';
 
-import useDemoLearning from '../hooks/useDemoLearning';
+import useDemoLearning from '../../hooks/useDemoLearning';
 import {
     awarenessCategories,
     scamTopics
-} from '../data/educationData';
+} from '../../data/educationData';
 
-import { getAwarenessLevels } from '../services/readinessApi';
+import { getAwarenessLevels } from '../../services/readinessApi';
 
-import '../css/education.css';
+import '../../css/education.css';
 
 function Awareness() {
     const { learning } = useDemoLearning();
