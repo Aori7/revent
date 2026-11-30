@@ -1,107 +1,93 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import PageBanner from "../components/common/PageBanner";
 import {
   ArrowLeft,
   ArrowRight,
   ShieldCheck,
-  Info,
   Smartphone,
+  CheckCircle2,
+  AlertCircle,
 } from "lucide-react";
+import { useRiri } from "../context/RiriContext";
+import { getRecipientMessage } from "../utils/ririMessages";
+import RecipientFamiliarity from "../components/payment/RecipientFamiliarity";
 
-import PageBanner from "../components/PageBanner";
-import "../css/paynow-transfer.css";
 import useTransactionRisk from "../hooks/useTransactionRisk";
 import { saveRiskAssessment } from "../utils/riskSession";
 import { saveDraft } from "../utils/demoSession";
 import { demoAccount } from "../data/demoBanking";
-import { usePaymentBehaviour } from "../context/PaymentBehaviourContext";
-
 import { demoRecipients } from "../utils/payNowRecipients";
 
+import "../css/paynow-transfer.css";
+
 export default function PayNowTransfer() {
+  const navigate = useNavigate();
   const [searchParams] = useSearchParams();
 
-  const [mobile, setMobile] = useState(
-    searchParams.get("mobile") || ""
-  );
-  const [recipient, setRecipient] = useState(null);
+  const { assess } = useTransactionRisk();
+  const { showRiriMessage, dismissRiriMessage } = useRiri();
   const [amount, setAmount] = useState("");
   const [reference, setReference] = useState("");
   const [error, setError] = useState("");
 
-  const navigate = useNavigate();
-  const { assess } = useTransactionRisk();
-  const { recordPaymentClick } = usePaymentBehaviour();
+  // Automatically retrieve the selected recipient.
+  const mobile = searchParams.get("mobile") || "";
 
+  const isValidMobile = /^[89]\d{7}$/.test(mobile);
+
+  const foundRecipient = isValidMobile ? demoRecipients[mobile] : null;
+
+  const recipient = foundRecipient
+    ? {
+        ...foundRecipient,
+        mobile,
+      }
+    : null;
+  // Riri's contextual recipient advice
   useEffect(() => {
-    const selectedMobile = searchParams.get("mobile");
+    if (!foundRecipient) return;
 
-    if (!selectedMobile) return;
+    const advice = getRecipientMessage(foundRecipient);
 
-    const found = demoRecipients[selectedMobile];
+    if (!advice) return;
 
-    if (found) {
-      setMobile(selectedMobile);
-
-      setRecipient({
-        ...found,
-        mobile: selectedMobile,
+    const timer = setTimeout(() => {
+      showRiriMessage({
+        ...advice,
+        duration: 12000,
       });
+    }, 800);
 
-      setError("");
-    }
-  }, [searchParams]);
+    return () => {
+      clearTimeout(timer);
+      dismissRiriMessage();
+    };
+  }, [mobile, foundRecipient, showRiriMessage, dismissRiriMessage]);
+  const value = Number(amount);
 
-  function lookupRecipient() {
-    const cleaned = mobile.replace(/\D/g, "");
+  const isValidAmount =
+    Number.isFinite(value) &&
+    value > 0 &&
+    /^\d+(\.\d{1,2})?$/.test(amount) &&
+    value <= demoAccount.balance;
 
-    if (!/^[89]\d{7}$/.test(cleaned)) {
-      setError("Enter a valid 8-digit Singapore mobile number.");
-      setRecipient(null);
-      return;
-    }
-
-    const found = demoRecipients[cleaned];
-
-    if (!found) {
-      setError(
-        "This number is not registered in the demo PayNow directory."
-      );
-      setRecipient(null);
-      return;
-    }
-
-    setRecipient({
-      ...found,
-      mobile: cleaned,
-    });
-
-    setError("");
-  }
-
+  // Validate and assess transaction risk.
   function submit(event) {
     event.preventDefault();
 
-    const cleaned = mobile.replace(/\D/g, "");
-    const value = Number(amount);
-
-    if (!recipient || recipient.mobile !== cleaned) {
-      setError("Please verify the recipient before continuing.");
+    if (!recipient) {
+      setError("Please select a registered PayNow recipient.");
       return;
     }
 
-    if (
-      !Number.isFinite(value) ||
-      value <= 0 ||
-      !/^\d+(\.\d{1,2})?$/.test(amount) ||
-      value > demoAccount.balance
-    ) {
+    if (!isValidAmount) {
       setError("Enter a valid amount within your available balance.");
       return;
     }
 
     try {
-      // 1. Save the PayNow payment draft.
+      // Save payment draft.
       const draft = saveDraft({
         transferType: "paynow",
         recipientName: recipient.maskedName,
@@ -110,174 +96,165 @@ export default function PayNowTransfer() {
         reference,
       });
 
-      // 2. Calculate risk using the shared service.
+      // Calculate transaction risk.
       const riskResult = assess(draft, {
         isNewRecipient: recipient.isNewRecipient,
       });
 
-      // 3. Save the assessment.
+      // Store risk assessment.
       saveRiskAssessment(draft, riskResult);
 
       console.log("PayNow Risk Assessment:", riskResult);
 
-      // 4. Route based on risk.
       setError("");
 
+      // Navigate according to risk level.
       if (riskResult.level === "low") {
         navigate("/transfer/confirmation");
       } else {
         navigate("/transfer/review");
       }
     } catch (err) {
-      setError(err.message);
+      setError(err.message || "Unable to continue payment.");
     }
   }
 
   return (
     <main className="paynow-page">
+      {/* Page banner */}
       <PageBanner
-        eyebrow="Transfers & Payments / PayNow"
-        title="PayNow Transfer"
-        description="Send money securely using a mobile number."
+        title="PayNow"
+        subtitle="Send money instantly with PayNow."
+        backTo="/transfer/paynow"
       />
 
       <div className="paynow-container">
-        <Link to="/transfer/paynow" className="paynow-back">
-          <ArrowLeft size={18} />
-          Back to PayNow
-        </Link>
-
-        <form className="paynow-card" onSubmit={submit}>
-          <div className="paynow-section-title">
-            <Smartphone size={24} />
-            <h2>Recipient Details</h2>
-          </div>
-
-          <label htmlFor="paynow-mobile">
-            Recipient mobile number
-          </label>
-
-          <div className="paynow-lookup-row">
-            <input
-              id="paynow-mobile"
-              type="tel"
-              inputMode="numeric"
-              placeholder="e.g. 91234567"
-              value={mobile}
-              onChange={(e) => {
-                setMobile(e.target.value);
-                setRecipient(null);
-                setError("");
-              }}
-              maxLength={12}
-              required
-            />
-
-            <button
-              type="button"
-              className="paynow-lookup-button"
-              onClick={lookupRecipient}
-            >
-              Verify
-            </button>
-          </div>
-
-          {recipient && (
-            <div className="paynow-recipient-result">
-              <div className="paynow-recipient-heading">
-                <ShieldCheck size={22} />
-                <strong>PayNow recipient found</strong>
-              </div>
-
-              <h3>{recipient.maskedName}</h3>
-
-              <p>
-                This is the partially masked registered name returned
-                by the simulated PayNow lookup.
-              </p>
-
-              <div className="paynow-privacy-note">
-                <Info size={18} />
-                <span>
-                  A masked name does not confirm someone's identity.
-                  Verify unexpected payment requests through a trusted
-                  channel.
-                </span>
-              </div>
+        {/* Invalid recipient */}
+        {!recipient ? (
+          <section className="pn-invalid-recipient">
+            <div className="pn-invalid-icon">
+              <AlertCircle size={30} />
             </div>
-          )}
 
-          <div className="paynow-divider" />
+            <h2>Recipient not found</h2>
 
-          <div className="paynow-section-title">
-            <h2>Transfer Details</h2>
-          </div>
-
-          <label htmlFor="paynow-amount">Amount (SGD)</label>
-
-          <input
-            id="paynow-amount"
-            type="number"
-            min="0.01"
-            step="0.01"
-            placeholder="0.00"
-            value={amount}
-            onChange={(e) => setAmount(e.target.value)}
-            required
-          />
-
-          <label htmlFor="paynow-reference">
-            Reference (optional)
-          </label>
-
-          <input
-            id="paynow-reference"
-            type="text"
-            placeholder="What's this payment for?"
-            value={reference}
-            onChange={(e) => setReference(e.target.value)}
-            maxLength={120}
-          />
-
-          {error && (
-            <p className="paynow-error" role="alert">
-              {error}
+            <p>
+              No PayNow recipient was found for this mobile number. Please check
+              the number and try again.
             </p>
-          )}
 
-          <div className="paynow-footer">
-            <div className="paynow-security-note">
-              <ShieldCheck size={18} />
-              <span>
-                REVENT checks for suspicious activity before you
-                complete a transfer.
+            <Link to="/transfer/paynow" className="pn-primary">
+              <ArrowLeft size={18} />
+              Choose another recipient
+            </Link>
+          </section>
+        ) : (
+          <form className="paynow-card" onSubmit={submit}>
+            {/* Recipient information */}
+            <div className="paynow-recipient-result">
+              <p className="pn-recipient-label">Sending money to</p>
+
+              <h2>{recipient.maskedName}</h2>
+
+              <div className="pn-recipient-mobile">
+                <span>+65 •••• {recipient.mobile.slice(-4)}</span>
+
+                <Link to="/transfer/paynow">Change</Link>
+              </div>
+
+              <span className="pn-found">
+                <CheckCircle2 size={16} />
+                Registered with PayNow
               </span>
             </div>
 
+            {/* Recipient familiarity */}
+            <RecipientFamiliarity recipient={recipient} />
+
+            {/* Amount */}
+            <div className="pn-amount">
+              <label htmlFor="paynow-amount">Enter amount</label>
+
+              <div className="pn-amount-input">
+                <span>SGD</span>
+
+                <input
+                  id="paynow-amount"
+                  type="text"
+                  inputMode="decimal"
+                  placeholder="0.00"
+                  value={amount}
+                  onChange={(event) => {
+                    const input = event.target.value;
+
+                    if (/^\d*(\.\d{0,2})?$/.test(input)) {
+                      setAmount(input);
+                      setError("");
+                    }
+                  }}
+                  required
+                />
+              </div>
+
+              {value > demoAccount.balance && (
+                <p className="paynow-error" role="alert">
+                  Amount exceeds your available balance.
+                </p>
+              )}
+            </div>
+
+            {/* Funding account */}
+            <div className="pn-account">
+              <div className="pn-account-row">
+                <span>Pay from</span>
+                <strong>REVENT Savings</strong>
+              </div>
+
+              <div className="pn-account-row">
+                <span>Available balance</span>
+
+                <strong>
+                  SGD{" "}
+                  {Number(demoAccount.balance).toLocaleString("en-SG", {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2,
+                  })}
+                </strong>
+              </div>
+            </div>
+
+            {/* Payment reference */}
+            <label htmlFor="paynow-reference">
+              Payment reference <span className="pn-optional">(optional)</span>
+            </label>
+
+            <input
+              id="paynow-reference"
+              type="text"
+              placeholder="Add a note"
+              value={reference}
+              onChange={(event) => setReference(event.target.value)}
+              maxLength={120}
+            />
+
+            {/* Error message */}
+            {error && (
+              <p className="paynow-error" role="alert">
+                {error}
+              </p>
+            )}
+
             <button
+              className="pn-primary"
               type="submit"
-              className="paynow-continue-button"
+              disabled={!isValidAmount}
             >
               Continue
               <ArrowRight size={18} />
             </button>
-          </div>
-        </form>
-
-        <p className="paynow-demo-notice">
-          Demo only. No real PayNow lookup or money transfer occurs.
-        </p>
+          </form>
+        )}
       </div>
-
-      <form
-        className="paynow-card"
-        onClick={(event) => {
-          if (event.target.closest("button")) {
-            recordPaymentClick();
-          }
-        }}
-        onSubmit={submit}
-      ></form>
     </main>
   );
 }
