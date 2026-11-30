@@ -1,7 +1,7 @@
 import { NavLink } from "react-router-dom";
 import { House, ArrowLeftRight, Gift, Menu } from "lucide-react";
 
-import RiriHead from "../assets/riri/idle-head.png";
+import RiriIcon from "./riri/RiriIcon";
 import "../css/nav/mobile-navbar.css";
 
 function MobileNavbar() {
@@ -38,12 +38,7 @@ function MobileNavbar() {
 
       {/* Riri AI */}
       <NavLink to="/scam-chatbot">
-        <img
-          src={RiriHead}
-          alt=""
-          className="mobile-nav-riri"
-          draggable={false}
-        />
+        <RiriIcon size={26} className="mobile-nav-riri" />
         <span>Riri AI</span>
       </NavLink>
 
