@@ -104,20 +104,6 @@ function Dashboard() {
 
           <div className="dashboard-update">
 
-            <span className="dashboard-current-date">
-
-              {new Date().toLocaleDateString(
-                "en-SG",
-                {
-                  weekday: "long",
-                  day: "numeric",
-                  month: "long",
-                  year: "numeric",
-                }
-              )}
-
-            </span>
-
           </div>
 
           <div className="dashboard-quick-actions">
