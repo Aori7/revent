@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 import {
   Users,
   ContactRound,
@@ -7,6 +9,8 @@ import {
 } from "lucide-react";
 
 export default function RecipientFamiliarity({ recipient }) {
+  const [showInfo, setShowInfo] = useState(false);
+
   const mutualCount = recipient.mutualContacts;
 
   const hasConnectionData =
@@ -16,62 +20,74 @@ export default function RecipientFamiliarity({ recipient }) {
 
   return (
     <section className="pn-familiarity">
-      <div className="pn-familiarity-header">
-        <Users size={20} />
 
-        <h3>Recipient connections</h3>
+      <div className="pn-familiarity-content">
 
-        <span
+        <div className="pn-familiarity-status">
+
+          {recipient.isSavedContact && (
+            <div className="pn-familiarity-item positive">
+              <ContactRound size={22} />
+              <strong>Saved contact</strong>
+            </div>
+          )}
+
+          {!hasConnectionData ? (
+            <div className="pn-familiarity-item neutral">
+              <Lock size={22} />
+              <strong>Connections unavailable</strong>
+            </div>
+          ) : mutualCount > 0 ? (
+            <div className="pn-familiarity-item positive">
+              <Users size={22} />
+
+              <strong>
+                {mutualCount} mutual{" "}
+                {mutualCount === 1
+                  ? "connection"
+                  : "connections"}
+              </strong>
+            </div>
+          ) : (
+            <div className="pn-familiarity-item caution">
+              <UserRound size={22} />
+              <strong>No mutual connections</strong>
+            </div>
+          )}
+
+        </div>
+
+        <button
+          type="button"
           className="pn-familiarity-info"
-          title="Connections indicate familiarity, not recipient safety."
+          onClick={() => setShowInfo(previous => !previous)}
+          aria-label="About recipient connections"
+          aria-expanded={showInfo}
         >
-          <Info size={18} />
-        </span>
+          <Info size={19} />
+        </button>
+
       </div>
 
-      {/* Saved contact */}
-      {recipient.isSavedContact && (
-        <div className="pn-familiarity-item positive">
-          <ContactRound size={22} />
+      {showInfo && (
+        <div className="pn-familiarity-explanation">
 
-          <div>
-            <strong>Saved contact</strong>
-          </div>
+          <strong>About recipient connections</strong>
+
+          <p>
+            Connections show whether a recipient is saved
+            in your contacts or shares visible mutual
+            contacts with you.
+          </p>
+
+          <p>
+            Connections provide additional context but
+            do not guarantee recipient safety.
+          </p>
+
         </div>
       )}
 
-      {/* Recipient connections */}
-      {!hasConnectionData ? (
-        <div className="pn-familiarity-item neutral">
-          <Lock size={22} />
-
-          <div>
-            <strong>Connections unavailable</strong>
-            <p>Private or unavailable.</p>
-          </div>
-        </div>
-      ) : mutualCount > 0 ? (
-        <div className="pn-familiarity-item positive">
-          <Users size={22} />
-
-          <div>
-            <strong>
-              {mutualCount} mutual{" "}
-              {mutualCount === 1
-                ? "connection"
-                : "connections"}
-            </strong>
-          </div>
-        </div>
-      ) : (
-        <div className="pn-familiarity-item caution">
-          <UserRound size={22} />
-
-          <div>
-            <strong>No mutual connections</strong>
-          </div>
-        </div>
-      )}
     </section>
   );
 }

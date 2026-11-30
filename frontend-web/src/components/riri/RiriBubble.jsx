@@ -185,19 +185,10 @@ export default function RiriBubble() {
         >
           <div className="riri-speech-header">
             <span className="riri-speech-title">
-              {showContextualMessage ? "Riri's tip 🐾" : "Meep! 🐾"}
+              {showContextualMessage ? "Before you pay" : "Meep! 🐾"}
             </span>
 
-            {showContextualMessage && (
-              <button
-                type="button"
-                className="riri-speech-dismiss"
-                aria-label="Dismiss Riri's message"
-                onClick={dismissRiriMessage}
-              >
-                <X size={16} />
-              </button>
-            )}
+
           </div>
 
           <span className="riri-speech-message" aria-live="polite">
