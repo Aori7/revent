@@ -44,41 +44,47 @@ const demoContacts = [
 export default function PayNowHome() {
   const navigate = useNavigate();
 
-  const [tab, setTab] = useState("recent");
   const [search, setSearch] = useState("");
   const [mobile, setMobile] = useState("");
 
   const isValidMobile = /^[89]\d{7}$/.test(mobile);
 
-  const registeredRecipient = isValidMobile
-    ? demoRecipients[mobile]
-    : null;
+  const registeredRecipient = isValidMobile ? demoRecipients[mobile] : null;
 
-  const isInvalidMobile =
-    mobile.length === 8 && !isValidMobile;
+  const isInvalidMobile = mobile.length === 8 && !isValidMobile;
 
-  const isUnregistered =
-    isValidMobile && !registeredRecipient;
+  const isUnregistered = isValidMobile && !registeredRecipient;
 
   const hasError = isInvalidMobile || isUnregistered;
 
-  const filteredContacts = demoContacts.filter((contact) => {
-    const query = search.trim().toLowerCase();
+  const filteredContacts = demoContacts
+    .filter((contact) => {
+      const query = search.trim().toLowerCase();
 
-    return (
-      contact.category === tab &&
-      (
-        contact.name.toLowerCase().includes(query) ||
-        contact.mobile.includes(query)
-      )
-    );
-  });
+      return (
+        contact.category === "contacts" &&
+        (contact.name.toLowerCase().includes(query) ||
+          contact.mobile.includes(query))
+      );
+    })
+    .sort((a, b) => a.name.localeCompare(b.name));
+
+  // Group contacts alphabetically
+  const groupedContacts = filteredContacts.reduce((groups, contact) => {
+    const letter = contact.name.charAt(0).toUpperCase();
+
+    if (!groups[letter]) {
+      groups[letter] = [];
+    }
+
+    groups[letter].push(contact);
+
+    return groups;
+  }, {});
 
   function selectRecipient(contact) {
     navigate(
-      `/transfer/paynow/send?mobile=${encodeURIComponent(
-        contact.mobile
-      )}`
+      `/transfer/paynow/send?mobile=${encodeURIComponent(contact.mobile)}`,
     );
   }
 
@@ -99,47 +105,35 @@ export default function PayNowHome() {
 
   return (
     <main className="paynow-home-page">
-
       {/* Page banner */}
       <header className="pn-header">
         <div className="pn-header-content">
-          <div className="pn-header-text">
-            <h1>PayNow</h1>
-            <p>Send money instantly with PayNow.</p>
-          </div>
-
           <Link
             to="/transfer"
             className="pn-back"
             aria-label="Back to Transfer and Pay"
           >
-            <ArrowLeft size={18} />
-            <span>Back</span>
+            <ArrowLeft size={26} />
           </Link>
+
+          <div className="pn-header-text">
+            <h1>PayNow</h1>
+            <p>Send money instantly with PayNow.</p>
+          </div>
         </div>
       </header>
 
       <div className="paynow-home-container">
         <h2>Send money</h2>
 
-        <p className="pn-muted">
-          Who would you like to pay?
-        </p>
+        <p className="pn-muted">Who would you like to pay?</p>
 
         {/* Mobile number entry */}
         <form onSubmit={submit}>
-          <label htmlFor="pn-mobile">
-            Mobile number
-          </label>
+          <label htmlFor="pn-mobile">Mobile number</label>
 
-          <div
-            className={`pn-number ${
-              hasError ? "invalid" : ""
-            }`}
-          >
-            <span className="pn-country-code">
-              +65
-            </span>
+          <div className={`pn-number ${hasError ? "invalid" : ""}`}>
+            <span className="pn-country-code">+65</span>
 
             <input
               id="pn-mobile"
@@ -155,11 +149,7 @@ export default function PayNowHome() {
                   : undefined
               }
               onChange={(event) =>
-                setMobile(
-                  event.target.value
-                    .replace(/\D/g, "")
-                    .slice(0, 8)
-                )
+                setMobile(event.target.value.replace(/\D/g, "").slice(0, 8))
               }
             />
           </div>
@@ -207,9 +197,8 @@ export default function PayNowHome() {
 
         <div className="pn-recent">
           {demoContacts
-            .filter(
-              (contact) => contact.category === "recent"
-            )
+            .filter((contact) => contact.category === "recent")
+            .slice(0, 4)
             .map((contact) => (
               <button
                 type="button"
@@ -234,13 +223,12 @@ export default function PayNowHome() {
             <span className="paynow-home-avatar">
               <Plus size={23} />
             </span>
-
             New
           </button>
         </div>
 
         {/* Recipient search */}
-        <h3>Recipients</h3>
+        <h3>Contacts</h3>
 
         <div className="paynow-home-search">
           <Search size={20} />
@@ -250,27 +238,8 @@ export default function PayNowHome() {
             placeholder="Search name or mobile number"
             aria-label="Search recipients"
             value={search}
-            onChange={(event) =>
-              setSearch(event.target.value)
-            }
+            onChange={(event) => setSearch(event.target.value)}
           />
-        </div>
-
-        {/* Recipient tabs */}
-        <div className="paynow-home-tabs">
-          {["recent", "contacts"].map((item) => (
-            <button
-              key={item}
-              type="button"
-              aria-pressed={tab === item}
-              className={`paynow-home-tab ${
-                tab === item ? "active" : ""
-              }`}
-              onClick={() => setTab(item)}
-            >
-              {item === "recent" ? "Recent" : "Contacts"}
-            </button>
-          ))}
         </div>
 
         {/* Recipient list */}
@@ -288,9 +257,7 @@ export default function PayNowHome() {
             <span className="paynow-home-recipient-info">
               <strong>{contact.name}</strong>
 
-              <span>
-                Mobile · •••• {contact.mobile.slice(-4)}
-              </span>
+              <span>Mobile · •••• {contact.mobile.slice(-4)}</span>
             </span>
 
             <ChevronRight size={20} />
@@ -298,9 +265,7 @@ export default function PayNowHome() {
         ))}
 
         {!filteredContacts.length && (
-          <p className="pn-muted">
-            No recipients found.
-          </p>
+          <p className="pn-muted">No recipients found.</p>
         )}
       </div>
     </main>
