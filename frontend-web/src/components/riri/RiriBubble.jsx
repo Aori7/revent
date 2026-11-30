@@ -4,7 +4,8 @@ import RiriQuickChat from "./RiriQuickChat";
 import RiriIdle from "../../assets/riri/riri-idle-v2.gif";
 import RiriWave from "../../assets/riri/riri-wave.webp";
 import "../../css/riri/riri-bubble.css";
-
+import { X } from "lucide-react";
+import { useRiri } from "../../context/RiriContext";
 const STORAGE_KEY = "reventRiriPosition";
 const MARGIN = 12;
 
@@ -37,6 +38,7 @@ export default function RiriBubble() {
   const bubbleRef = useRef(null);
   const dragRef = useRef(null);
   const movedRef = useRef(false);
+  const { ririMessage, dismissRiriMessage } = useRiri();
 
   const [position, setPosition] = useState(getSavedPosition);
 
@@ -126,20 +128,28 @@ export default function RiriBubble() {
     if (movedRef.current) {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(positionRef.current));
     } else if (event.type === "pointerup") {
+      dismissRiriMessage();
       setIsChatOpen((previous) => !previous);
     }
   }
-  const showGreeting = isHovered && !isDragging && !isChatOpen;
-  const shouldWave = isHovered && !isDragging && !isChatOpen;
+  const showContextualMessage = !!ririMessage && !isDragging && !isChatOpen;
+
+  const showGreeting = isHovered && !isDragging && !isChatOpen && !ririMessage;
+
+  const showSpeech = showGreeting || showContextualMessage;
+
+  const shouldWave = showGreeting;
   const speechSide = position.x > window.innerWidth / 2 ? "left" : "right";
+
+  const requiredSpeechSpace = 240;
 
   const hasSideSpace =
     speechSide === "left"
-      ? position.x >= 210
+      ? position.x >= requiredSpeechSpace
       : window.innerWidth -
           position.x -
           (bubbleRef.current?.offsetWidth || 100) >=
-        210;
+        requiredSpeechSpace;
 
   const speechPosition = hasSideSpace
     ? speechSide
@@ -165,14 +175,36 @@ export default function RiriBubble() {
         onMouseLeave={() => setIsHovered(false)}
       >
         {/* Greeting speech bubble */}
+        {/* Riri speech bubble */}
         <div
           className={`riri-speech riri-speech-${speechPosition} ${
-            showGreeting ? "riri-speech-visible" : ""
-          }`}
-          aria-hidden={!showGreeting}
+            showSpeech ? "riri-speech-visible" : ""
+          } ${showContextualMessage ? "riri-speech-contextual" : ""}`}
+          aria-hidden={!showSpeech}
+          onPointerDown={(event) => event.stopPropagation()}
         >
-          <span className="riri-speech-title">Meep! 🐾</span>
-          <span>How can Riri help you today?</span>
+          <div className="riri-speech-header">
+            <span className="riri-speech-title">
+              {showContextualMessage ? "Riri's tip 🐾" : "Meep! 🐾"}
+            </span>
+
+            {showContextualMessage && (
+              <button
+                type="button"
+                className="riri-speech-dismiss"
+                aria-label="Dismiss Riri's message"
+                onClick={dismissRiriMessage}
+              >
+                <X size={16} />
+              </button>
+            )}
+          </div>
+
+          <span className="riri-speech-message" aria-live="polite">
+            {showContextualMessage
+              ? ririMessage.message
+              : "How can Riri help you today?"}
+          </span>
         </div>
 
         {/* Animated Riri avatar */}

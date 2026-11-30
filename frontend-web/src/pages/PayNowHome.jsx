@@ -1,23 +1,19 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+
 import {
   ArrowLeft,
   ArrowRight,
   Search,
-  Clock3,
-  ContactRound,
-  UserRound,
   Plus,
-  Smartphone,
-  ShieldCheck,
+  CheckCircle2,
+  AlertCircle,
   ChevronRight,
 } from "lucide-react";
 
-import PageBanner from "../components/PageBanner";
+import { demoRecipients } from "../utils/payNowRecipients";
 import "../css/paynow-home.css";
 
-// Fictional contacts for prototype testing.
-// Mobile numbers match your existing PayNow demo directory.
 const demoContacts = [
   {
     id: "alex",
@@ -50,17 +46,32 @@ export default function PayNowHome() {
 
   const [tab, setTab] = useState("recent");
   const [search, setSearch] = useState("");
+  const [mobile, setMobile] = useState("");
+
+  const isValidMobile = /^[89]\d{7}$/.test(mobile);
+
+  const registeredRecipient = isValidMobile
+    ? demoRecipients[mobile]
+    : null;
+
+  const isInvalidMobile =
+    mobile.length === 8 && !isValidMobile;
+
+  const isUnregistered =
+    isValidMobile && !registeredRecipient;
+
+  const hasError = isInvalidMobile || isUnregistered;
 
   const filteredContacts = demoContacts.filter((contact) => {
-    const matchesTab = contact.category === tab;
-
     const query = search.trim().toLowerCase();
 
-    const matchesSearch =
-      contact.name.toLowerCase().includes(query) ||
-      contact.mobile.includes(query);
-
-    return matchesTab && matchesSearch;
+    return (
+      contact.category === tab &&
+      (
+        contact.name.toLowerCase().includes(query) ||
+        contact.mobile.includes(query)
+      )
+    );
   });
 
   function selectRecipient(contact) {
@@ -71,151 +82,226 @@ export default function PayNowHome() {
     );
   }
 
+  function getInitials(name) {
+    return name
+      .split(" ")
+      .map((word) => word[0])
+      .join("");
+  }
+
+  function submit(event) {
+    event.preventDefault();
+
+    if (registeredRecipient) {
+      selectRecipient({ mobile });
+    }
+  }
+
   return (
     <main className="paynow-home-page">
-      <PageBanner
-        eyebrow="Transfers & Payments / PayNow"
-        title="PayNow"
-        description="Send money instantly using PayNow."
-      />
 
-      <div className="paynow-home-container">
-        <Link to="/transfer" className="paynow-home-back">
-          <ArrowLeft size={18} />
-          Back to Transfer & Pay
-        </Link>
-
-        <section className="paynow-home-panel">
-          <div className="paynow-home-heading">
-            <div className="paynow-home-heading-icon">
-              <Smartphone size={25} />
-            </div>
-
-            <div>
-              <h2>Who are you paying?</h2>
-              <p>
-                Choose a recipient or enter a new mobile number.
-              </p>
-            </div>
+      {/* Page banner */}
+      <header className="pn-header">
+        <div className="pn-header-content">
+          <div className="pn-header-text">
+            <h1>PayNow</h1>
+            <p>Send money instantly with PayNow.</p>
           </div>
 
-          <div className="paynow-home-search">
-            <Search size={19} />
+          <Link
+            to="/transfer"
+            className="pn-back"
+            aria-label="Back to Transfer and Pay"
+          >
+            <ArrowLeft size={18} />
+            <span>Back</span>
+          </Link>
+        </div>
+      </header>
+
+      <div className="paynow-home-container">
+        <h2>Send money</h2>
+
+        <p className="pn-muted">
+          Who would you like to pay?
+        </p>
+
+        {/* Mobile number entry */}
+        <form onSubmit={submit}>
+          <label htmlFor="pn-mobile">
+            Mobile number
+          </label>
+
+          <div
+            className={`pn-number ${
+              hasError ? "invalid" : ""
+            }`}
+          >
+            <span className="pn-country-code">
+              +65
+            </span>
 
             <input
-              type="search"
-              placeholder="Search name or mobile number"
-              aria-label="Search PayNow recipients"
-              value={search}
+              id="pn-mobile"
+              type="tel"
+              inputMode="numeric"
+              placeholder="Enter mobile number"
+              value={mobile}
+              maxLength={8}
+              aria-invalid={hasError}
+              aria-describedby={
+                hasError || registeredRecipient
+                  ? "pn-lookup-feedback"
+                  : undefined
+              }
               onChange={(event) =>
-                setSearch(event.target.value)
+                setMobile(
+                  event.target.value
+                    .replace(/\D/g, "")
+                    .slice(0, 8)
+                )
               }
             />
           </div>
 
-          <div className="paynow-home-tabs">
-            <button
-              type="button"
-              className={`paynow-home-tab ${
-                tab === "recent" ? "active" : ""
-              }`}
-              onClick={() => setTab("recent")}
+          {/* Automatic lookup feedback */}
+          {registeredRecipient && (
+            <div
+              id="pn-lookup-feedback"
+              className="pn-lookup-success"
+              role="status"
             >
-              <Clock3 size={17} />
-              Recent
-            </button>
+              <CheckCircle2 size={17} />
+              <span>PayNow recipient found.</span>
+            </div>
+          )}
 
-            <button
-              type="button"
-              className={`paynow-home-tab ${
-                tab === "contacts" ? "active" : ""
-              }`}
-              onClick={() => setTab("contacts")}
+          {hasError && (
+            <div
+              id="pn-lookup-feedback"
+              className="pn-lookup-error"
+              role="alert"
             >
-              <ContactRound size={17} />
-              Contacts
-            </button>
-          </div>
+              <AlertCircle size={17} />
 
-          <div className="paynow-home-section-heading">
-            <h3>
-              {tab === "recent"
-                ? "Recent Recipients"
-                : "Your Contacts"}
-            </h3>
+              <span>
+                {isInvalidMobile
+                  ? "Enter a valid Singapore mobile number."
+                  : "No PayNow recipient found for this number."}
+              </span>
+            </div>
+          )}
 
-            <span>{filteredContacts.length} found</span>
-          </div>
+          <button
+            type="submit"
+            className="pn-primary"
+            disabled={!registeredRecipient}
+          >
+            Continue
+            <ArrowRight size={18} />
+          </button>
+        </form>
 
-          <div className="paynow-home-list">
-            {filteredContacts.length > 0 ? (
-              filteredContacts.map((contact) => (
-                <button
-                  key={contact.id}
-                  type="button"
-                  className="paynow-home-recipient"
-                  onClick={() => selectRecipient(contact)}
-                >
-                  <div className="paynow-home-avatar">
-                    <UserRound size={22} />
-                  </div>
+        {/* Recent recipients */}
+        <h3>Recent recipients</h3>
 
-                  <div className="paynow-home-recipient-info">
-                    <strong>{contact.name}</strong>
-                    <span>
-                      Mobile · •••• {contact.mobile.slice(-4)}
-                    </span>
-                  </div>
+        <div className="pn-recent">
+          {demoContacts
+            .filter(
+              (contact) => contact.category === "recent"
+            )
+            .map((contact) => (
+              <button
+                type="button"
+                key={contact.id}
+                onClick={() => selectRecipient(contact)}
+              >
+                <span className="paynow-home-avatar">
+                  {getInitials(contact.name)}
+                </span>
 
-                  <ChevronRight size={19} />
-                </button>
-              ))
-            ) : (
-              <div className="paynow-home-empty">
-                <Search size={28} />
-                <p>No recipients found.</p>
-              </div>
-            )}
-          </div>
-
-          <div className="paynow-home-divider" />
+                {contact.name.split(" ")[0]}
+              </button>
+            ))}
 
           <button
             type="button"
-            className="paynow-home-new"
-            onClick={() =>
-              navigate("/transfer/paynow/send")
-            }
+            onClick={() => {
+              setMobile("");
+              document.getElementById("pn-mobile").focus();
+            }}
           >
-            <div className="paynow-home-new-icon">
+            <span className="paynow-home-avatar">
               <Plus size={23} />
-            </div>
+            </span>
 
-            <div>
-              <strong>Pay a new recipient</strong>
-              <span>
-                Enter a PayNow mobile number manually
-              </span>
-            </div>
-
-            <ArrowRight size={19} />
+            New
           </button>
+        </div>
 
-          <div className="paynow-home-security">
-            <ShieldCheck size={20} />
+        {/* Recipient search */}
+        <h3>Recipients</h3>
 
-            <p>
-              REVENT assesses payments for potential
-              scam indicators, including transfers to
-              unfamiliar recipients.
-            </p>
-          </div>
-        </section>
+        <div className="paynow-home-search">
+          <Search size={20} />
 
-        <p className="paynow-home-disclaimer">
-          Prototype only. Contacts and recent recipients
-          are simulated and are not retrieved from your phone.
-        </p>
+          <input
+            type="search"
+            placeholder="Search name or mobile number"
+            aria-label="Search recipients"
+            value={search}
+            onChange={(event) =>
+              setSearch(event.target.value)
+            }
+          />
+        </div>
+
+        {/* Recipient tabs */}
+        <div className="paynow-home-tabs">
+          {["recent", "contacts"].map((item) => (
+            <button
+              key={item}
+              type="button"
+              aria-pressed={tab === item}
+              className={`paynow-home-tab ${
+                tab === item ? "active" : ""
+              }`}
+              onClick={() => setTab(item)}
+            >
+              {item === "recent" ? "Recent" : "Contacts"}
+            </button>
+          ))}
+        </div>
+
+        {/* Recipient list */}
+        {filteredContacts.map((contact) => (
+          <button
+            type="button"
+            key={contact.id}
+            className="paynow-home-recipient"
+            onClick={() => selectRecipient(contact)}
+          >
+            <span className="paynow-home-avatar">
+              {getInitials(contact.name)}
+            </span>
+
+            <span className="paynow-home-recipient-info">
+              <strong>{contact.name}</strong>
+
+              <span>
+                Mobile · •••• {contact.mobile.slice(-4)}
+              </span>
+            </span>
+
+            <ChevronRight size={20} />
+          </button>
+        ))}
+
+        {!filteredContacts.length && (
+          <p className="pn-muted">
+            No recipients found.
+          </p>
+        )}
       </div>
     </main>
   );

@@ -215,7 +215,112 @@
     border-top: 1px solid #e8c5b8;
     border-left: 1px solid #e8c5b8;
 }
+/* Contextual speech */
 
+.riri-speech.riri-speech-contextual {
+    width: 195px;
+    max-width: calc(100vw - 32px);
+    padding: 14px;
+
+    pointer-events: auto;
+    cursor: default;
+
+    background: #ffffff;
+    border: 1px solid #e9c7b9;
+    border-radius: 16px;
+
+    box-shadow: 0 5px 20px rgba(70, 25, 20, 0.08);
+}
+
+.riri-speech-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+
+    margin-bottom: 5px;
+}
+
+.riri-speech-message {
+    display: block;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #383838;
+}
+
+.riri-speech-dismiss {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+
+    color: #888888;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.riri-speech-dismiss:hover {
+    background: #f5eeee;
+    color: #a51f30;
+}
+/* Contextual speech refinement */
+
+.riri-speech.riri-speech-contextual {
+    width: 220px;
+    padding: 14px 16px;
+
+    border: 1px solid #e8c5b8;
+    border-radius: 16px;
+
+    box-sizing: border-box;
+}
+
+.riri-speech-contextual .riri-speech-title {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.riri-speech-message {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.riri-speech-dismiss {
+    width: 32px;
+    height: 32px;
+    touch-action: manipulation;
+}
+
+@media (max-width: 768px) {
+    .riri-speech.riri-speech-contextual {
+        width: 210px;
+        padding: 14px;
+    }
+
+    .riri-speech-message {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+}
+@media (max-width: 768px) {
+    .riri-speech.riri-speech-contextual {
+        width: 180px;
+        padding: 12px;
+    }
+
+    .riri-speech-message {
+        font-size: 15px;
+        line-height: 1.45;
+    }
+}
 @media (prefers-reduced-motion: reduce) {
     .riri-speech {
         transition: none;

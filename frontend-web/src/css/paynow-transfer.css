@@ -1,208 +1,729 @@
 .paynow-page {
-  min-height: 100vh;
-  background: #f5f6f8;
+    background: #ffffff;
+    min-height: 100vh;
+    color: #242424;
+    padding-bottom: 120px;
+    box-sizing: border-box;
 }
 
-.paynow-container {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 30px 20px 100px;
+.paynow-page * {
+    box-sizing: border-box;
 }
 
-.paynow-back {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 22px;
-  color: #ed0016;
-  text-decoration: none;
-  font-weight: 600;
+.paynow-page .pn-header {
+    display: block;
+    width: 100%;
+    padding: 24px 0;
+
+    background: linear-gradient(
+        110deg,
+        #b01f2e 0%,
+        #850e20 100%
+    );
+
+    color: white;
+    border: none;
+    border-radius: 0;
 }
 
-.paynow-card {
-  background: #ffffff;
-  border: 1px solid #e1e4e8;
-  border-radius: 14px;
-  padding: 32px;
+.paynow-page .pn-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
 }
 
-.paynow-section-title {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 22px;
-  color: #ed0016;
+.paynow-page .pn-header-text {
+    flex: 1;
+    min-width: 0;
 }
 
-.paynow-section-title h2 {
-  font-size: 23px;
-  color: #242424;
-  margin: 0;
+.paynow-page .pn-header h1 {
+    margin: 0 0 8px;
+
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+    text-align: left;
 }
 
-.paynow-card label {
-  display: block;
-  font-weight: 600;
-  margin: 18px 0 8px;
-  color: #242424;
+.paynow-page .pn-header p {
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.95);
 }
 
-.paynow-card input {
-  width: 100%;
-  min-width: 0;
-  box-sizing: border-box;
-  padding: 15px;
-  border: 1px solid #ccd3dc;
-  border-radius: 9px;
-  font: inherit;
-  font-size: 17px;
-  background: #ffffff;
-  color: #242424;
+/* Back button */
+
+.paynow-page .pn-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 16px;
+    flex-shrink: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 10px;
+
+    background: transparent;
+    color: white;
+
+    font-size: 14px;
+    text-decoration: none;
+
+    transition: background 0.2s ease,
+                transform 0.2s ease;
 }
 
-.paynow-card input:focus {
-  outline: 2px solid #ed0016;
-  outline-offset: 1px;
+.paynow-page .pn-back:hover {
+    background: rgba(255, 255, 255, 0.12);
 }
 
-.paynow-lookup-row {
-  display: flex;
-  gap: 12px;
+.paynow-page .pn-back:active {
+    transform: scale(0.96);
 }
 
-.paynow-lookup-row input {
-  flex: 1;
+.paynow-page .paynow-container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 26px 20px;
 }
 
-.paynow-lookup-button {
-  background: #ed0016;
-  color: #ffffff;
-  border: none;
-  border-radius: 9px;
-  padding: 0 24px;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
+.paynow-page .paynow-card {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: white;
 }
 
-.paynow-recipient-result {
-  margin-top: 20px;
-  padding: 22px;
-  border: 1px solid #dce1e7;
-  border-radius: 12px;
-  background: #f8f9fb;
+.paynow-page button,
+.paynow-page input {
+    font: inherit;
 }
 
-.paynow-recipient-heading {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #15803d;
+.paynow-page button {
+    cursor: pointer;
 }
 
-.paynow-recipient-result h3 {
-  font-size: 25px;
-  margin: 16px 0 8px;
+.paynow-page button:focus-visible,
+.paynow-page input:focus-visible,
+.paynow-page a:focus-visible {
+    outline: 2px solid #b01f2e;
+    outline-offset: 3px;
 }
 
-.paynow-recipient-result p {
-  color: #6b7280;
-  line-height: 1.6;
-  margin: 0;
+
+.paynow-page label {
+    display: block;
+    font-weight: 600;
+    margin: 18px 0 10px;
+    color: #242424;
 }
 
-.paynow-privacy-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  padding: 14px;
-  background: #fff8e8;
-  border-radius: 9px;
-  margin-top: 18px;
-  color: #805600;
-  font-size: 14px;
+.paynow-page input {
+    width: 100%;
+    min-width: 0;
+
+    padding: 15px;
+
+    border: 1px solid #dedee3;
+    border-radius: 10px;
+
+    background: #f5f5f7;
+    color: #242424;
+    font-size: 16px;
+
+    transition: border-color 0.2s ease,
+                background 0.2s ease;
 }
 
-.paynow-privacy-note svg {
-  flex-shrink: 0;
+.paynow-page input:focus {
+    border-color: #a51f30;
+    background: white;
 }
 
-.paynow-divider {
-  height: 1px;
-  background: #e1e4e8;
-  margin: 30px 0;
+.paynow-page input::placeholder {
+    color: #8b9099;
 }
 
-.paynow-footer {
-  margin-top: 30px;
+.paynow-page .pn-optional {
+    font-weight: 400;
+    color: #777e89;
+    font-size: 13px;
 }
 
-.paynow-security-note {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #6b7280;
-  margin-bottom: 20px;
-  font-size: 14px;
+.paynow-page .paynow-recipient-result {
+    text-align: center;
+    padding: 8px 0 18px;
+
+    animation: paynow-recipient-appear 0.3s ease;
 }
 
-.paynow-security-note svg {
-  flex-shrink: 0;
-  color: #15803d;
+@keyframes paynow-recipient-appear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
-.paynow-continue-button {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  padding: 16px;
-  background: #ed0016;
-  color: #ffffff;
-  border: none;
-  border-radius: 9px;
-  font: inherit;
-  font-size: 18px;
-  font-weight: 600;
-  cursor: pointer;
+.paynow-page .pn-recipient-icon {
+    display: grid;
+    place-items: center;
+
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 16px;
+
+    border-radius: 50%;
+    background: #f2e5e8;
+    color: #791e2c;
 }
 
-.paynow-continue-button:hover,
-.paynow-lookup-button:hover {
-  background: #c70013;
+.paynow-page .pn-recipient-label {
+    margin: 0 0 8px;
+    color: #646974;
+    font-size: 14px;
 }
 
-.paynow-error {
-  color: #b91c1c;
-  margin-top: 16px;
+.paynow-page .paynow-recipient-result h2 {
+    margin: 8px 0;
+    color: #242424;
+    font-size: 26px;
+    overflow-wrap: anywhere;
 }
 
-.paynow-demo-notice {
-  text-align: center;
-  color: #6b7280;
-  margin-top: 20px;
-  font-size: 13px;
+.paynow-page .pn-recipient-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin: 10px 0;
+
+    font-size: 15px;
+    color: #646974;
 }
 
-@media (max-width: 600px) {
-  .paynow-container {
-    padding: 22px 14px 110px;
-  }
+.paynow-page .pn-recipient-mobile a {
+    color: #a51f30;
+    font-weight: 600;
+    text-decoration: none;
+}
 
-  .paynow-card {
+.paynow-page .pn-recipient-mobile a:hover {
+    text-decoration: underline;
+}
+
+.paynow-page .pn-found {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    color: #28704c;
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+.paynow-page .pn-familiarity {
+    margin-top: 6px;
     padding: 20px;
-  }
 
-  .paynow-lookup-row {
+    background: #f7f7f8;
+    border: 1px solid #e9e9ed;
+    border-radius: 14px;
+
+    text-align: left;
+}
+
+.paynow-page .pn-familiarity-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #444952;
+}
+
+.paynow-page .pn-familiarity-header > svg {
+    flex-shrink: 0;
+}
+
+.paynow-page .pn-familiarity-header h3 {
+    flex: 1;
+    margin: 0;
+
+    font-size: 16px;
+    font-weight: 600;
+    color: #242424;
+}
+
+.paynow-page .pn-familiarity-info {
+    display: flex;
+    color: #777e89;
+}
+
+.paynow-page .pn-familiarity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin-top: 18px;
+}
+
+.paynow-page .pn-familiarity-item > svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.paynow-page .pn-familiarity-item strong {
+    font-size: 15px;
+    font-weight: 600;
+    color: #242424;
+}
+
+.paynow-page .pn-familiarity-item p {
+    margin: 5px 0 0;
+
+    color: #646974;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.paynow-page .pn-familiarity-item.positive > svg {
+    color: #28704c;
+}
+
+.paynow-page .pn-familiarity-item.caution > svg {
+    color: #a57932;
+}
+
+.paynow-page .pn-familiarity-item.neutral > svg {
+    color: #777e89;
+}
+
+.paynow-page .pn-familiarity-footer {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+
+    margin-top: 18px;
+    padding-top: 14px;
+
+    border-top: 1px solid #e2e2e6;
+
+    color: #777e89;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.paynow-page .pn-familiarity-footer svg {
+    flex-shrink: 0;
+}
+
+
+.paynow-page .pn-amount {
+    text-align: center;
+
+    padding: 24px 0;
+    margin-top: 24px;
+
+    border-top: 1px solid #eeeeee;
+}
+
+.paynow-page .pn-amount label {
+    color: #646974;
+    font-weight: 500;
+    margin: 0 0 12px;
+}
+
+.paynow-page .pn-amount-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.paynow-page .pn-amount-input > span {
+    font-size: 18px;
+    color: #646974;
+    font-weight: 500;
+}
+
+.paynow-page .pn-amount input {
+    width: 230px;
+    max-width: 75%;
+    padding: 10px 0;
+
+    border: none;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    background: transparent;
+
+    font-size: 42px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.paynow-page .pn-amount input:focus {
+    outline: none;
+    border-bottom-color: #a51f30;
+    background: transparent;
+}
+
+.paynow-page .pn-amount input::placeholder {
+    color: #a6a6ad;
+}
+
+
+.paynow-page .pn-account {
+    display: flex;
     flex-direction: column;
-  }
+    gap: 14px;
 
-  .paynow-lookup-button {
+    background: #f5f5f7;
+    padding: 18px;
+    border-radius: 12px;
+
+    margin-bottom: 24px;
+}
+
+.paynow-page .pn-account-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.paynow-page .pn-account-row + .pn-account-row {
+    padding-top: 14px;
+    border-top: 1px solid #e4e4e8;
+}
+
+.paynow-page .pn-account span {
+    font-size: 14px;
+    color: #646974;
+}
+
+.paynow-page .pn-account strong {
+    color: #242424;
+    font-size: 15px;
+}
+
+
+.paynow-page .pn-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
     padding: 14px;
-  }
+    margin-top: 24px;
 
-  .paynow-section-title h2 {
-    font-size: 21px;
-  }
+    background: #f5f5f7;
+    border-radius: 12px;
+
+    color: #555b65;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.paynow-page .pn-note svg {
+    flex-shrink: 0;
+    color: #791e2c;
+}
+
+.paynow-page .pn-primary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 16px;
+    margin-top: 16px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #a51f30;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.paynow-page .pn-primary:hover:not(:disabled) {
+    background: #791e2c;
+}
+
+.paynow-page .pn-primary:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.paynow-page .pn-primary:disabled {
+    background: #d59aa3;
+    cursor: not-allowed;
+}
+
+
+.paynow-page .paynow-error {
+    color: #b42330;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.paynow-page .pn-invalid-recipient {
+    max-width: 420px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.paynow-page .pn-invalid-icon {
+    display: grid;
+    place-items: center;
+
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+
+    background: #fbecee;
+    color: #a51f30;
+    border-radius: 50%;
+}
+
+.paynow-page .pn-invalid-recipient h2 {
+    font-size: 24px;
+    margin: 0 0 12px;
+}
+
+.paynow-page .pn-invalid-recipient p {
+    color: #646974;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+/* Recipient information refinement */
+
+.paynow-page .paynow-recipient-result {
+    padding: 16px 0 24px;
+}
+
+.paynow-page .pn-recipient-label {
+    font-size: 17px;
+    color: #646974;
+    margin-bottom: 10px;
+}
+
+.paynow-page .paynow-recipient-result h2 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 8px 0 12px;
+}
+
+.paynow-page .pn-recipient-mobile {
+    font-size: 16px;
+    gap: 14px;
+}
+
+.paynow-page .pn-found {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+/* Recipient connections */
+
+.paynow-page .pn-familiarity {
+    padding: 20px;
+    border-radius: 14px;
+}
+
+.paynow-page .pn-familiarity-header h3 {
+    font-size: 18px;
+}
+
+.paynow-page .pn-familiarity-item strong {
+    font-size: 17px;
+}
+
+.paynow-page .pn-familiarity-item p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.paynow-page .pn-familiarity-footer {
+    font-size: 14px;
+}
+
+/* Amount entry */
+
+.paynow-page .pn-amount {
+    text-align: left;
+    border-top: none;
+    padding: 0;
+    margin: 28px 0 24px;
+}
+
+.paynow-page .pn-amount label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #242424;
+    margin-bottom: 12px;
+}
+
+.paynow-page .pn-amount-input {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 88px;
+    padding: 12px 20px;
+
+    border: 1.5px solid #c9c9cf;
+    border-radius: 14px;
+    background: #ffffff;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.paynow-page .pn-amount-input:focus-within {
+    border-color: #a51f30;
+    box-shadow: 0 0 0 3px rgba(165, 31, 48, 0.08);
+}
+
+.paynow-page .pn-amount-input > span {
+    font-size: 18px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.paynow-page .pn-amount input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+
+    padding: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    text-align: right;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.paynow-page .pn-amount input:focus {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+/* Funding account */
+
+.paynow-page .pn-account span {
+    font-size: 15px;
+}
+
+.paynow-page .pn-account strong {
+    font-size: 16px;
+}
+
+.paynow-page .pn-optional {
+    font-size: 14px;
+}
+
+.paynow-page .paynow-error {
+    font-size: 15px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .paynow-page .paynow-recipient-result h2 {
+        font-size: 30px;
+    }
+
+    .paynow-page .pn-amount input {
+        font-size: 36px;
+    }
+
+    .paynow-page .pn-amount-input {
+        min-height: 80px;
+        padding: 12px 16px;
+    }
+
+    .paynow-page .pn-familiarity {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .paynow-page .pn-header {
+        padding: 22px 0;
+    }
+
+    .paynow-page .pn-header-content {
+        padding: 0 20px;
+        gap: 12px;
+    }
+
+    .paynow-page .pn-header h1 {
+        font-size: 26px;
+        margin-bottom: 6px;
+    }
+
+    .paynow-page .pn-header p {
+        font-size: 14px;
+    }
+
+    .paynow-page .pn-back {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .paynow-page .paynow-container {
+        padding: 24px 20px;
+    }
+
+    .paynow-page .pn-amount input {
+        font-size: 36px;
+        width: 190px;
+    }
+
+    .paynow-page .pn-familiarity {
+        padding: 16px;
+    }
+
+    .paynow-page .pn-account {
+        padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .paynow-page * {
+        animation: none;
+        transition: none;
+    }
 }
