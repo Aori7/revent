@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-
+import PageBanner from "../components/common/PageBanner";
 import {
   ArrowLeft,
   ArrowRight,
@@ -106,22 +106,11 @@ export default function PayNowHome() {
   return (
     <main className="paynow-home-page">
       {/* Page banner */}
-      <header className="pn-header">
-        <div className="pn-header-content">
-          <Link
-            to="/transfer"
-            className="pn-back"
-            aria-label="Back to Transfer and Pay"
-          >
-            <ArrowLeft size={26} />
-          </Link>
-
-          <div className="pn-header-text">
-            <h1>PayNow</h1>
-            <p>Send money instantly with PayNow.</p>
-          </div>
-        </div>
-      </header>
+      <PageBanner
+        title="PayNow"
+        subtitle="Send money instantly with PayNow."
+        backTo="/transfer"
+      />
 
       <div className="paynow-home-container">
         <h2>Send money</h2>
@@ -212,19 +201,6 @@ export default function PayNowHome() {
                 {contact.name.split(" ")[0]}
               </button>
             ))}
-
-          <button
-            type="button"
-            onClick={() => {
-              setMobile("");
-              document.getElementById("pn-mobile").focus();
-            }}
-          >
-            <span className="paynow-home-avatar">
-              <Plus size={23} />
-            </span>
-            New
-          </button>
         </div>
 
         {/* Recipient search */}

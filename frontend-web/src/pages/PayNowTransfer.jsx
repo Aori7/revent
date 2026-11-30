@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
-
+import PageBanner from "../components/common/PageBanner";
 import {
   ArrowLeft,
   ArrowRight,
@@ -122,23 +122,11 @@ export default function PayNowTransfer() {
   return (
     <main className="paynow-page">
       {/* Page banner */}
-      <header className="pn-header">
-        <div className="pn-header-content">
-          <div className="pn-header-text">
-            <h1>PayNow</h1>
-            <p>Send money instantly with PayNow.</p>
-          </div>
-
-          <Link
-            to="/transfer/paynow"
-            className="pn-back"
-            aria-label="Back to PayNow"
-          >
-            <ArrowLeft size={18} />
-            <span>Back</span>
-          </Link>
-        </div>
-      </header>
+      <PageBanner
+        title="PayNow"
+        subtitle="Send money instantly with PayNow."
+        backTo="/transfer/paynow"
+      />
 
       <div className="paynow-container">
         {/* Invalid recipient */}

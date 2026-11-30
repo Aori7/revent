@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-
+import PageBanner from "../components/common/PageBanner";
 import {
   Smartphone,
   Landmark,
@@ -13,7 +13,6 @@ import {
   BookmarkCheck,
 } from "lucide-react";
 
-import PageBanner from "../components/PageBanner";
 
 import {
   getSavedReview,

@@ -1,47 +1,154 @@
-.page-banner {
-  width: 100%;
-  box-sizing: border-box;
-  background: linear-gradient(
-    110deg,
-    #ed0016 0%,
-    #cf0012 48%,
-    #79000a 100%
-  );
-  color: #ffffff;
-  padding: 36px max(5%, calc((100% - 1100px) / 2));
+.revent-page-banner {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    width: 100%;
+    padding: 32px 0;
+
+    background: linear-gradient(
+        110deg,
+        #4b1923 0%,
+        #791e2c 55%,
+        #a51f30 100%
+    );
+
+    color: #ffffff;
+    border: none;
+    border-radius: 0;
+    box-sizing: border-box;
 }
 
-.page-banner-content {
-  width: 100%;
-  max-width: 1100px;
-  margin: 0 auto;
+/* Decorative circles */
+
+.revent-page-banner::before,
+.revent-page-banner::after {
+    content: "";
+    position: absolute;
+
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.045);
+
+    pointer-events: none;
+    z-index: -1;
 }
 
-.page-banner-eyebrow {
-  font-size: 13px;
-  margin: 0 0 8px;
-  color: rgba(255, 255, 255, 0.85);
+.revent-page-banner::before {
+    width: 260px;
+    height: 260px;
+
+    top: -150px;
+    right: -70px;
 }
 
-.page-banner h1 {
-  font-size: 34px;
-  font-weight: 750;
-  margin: 0 0 6px;
-  color: #ffffff;
+.revent-page-banner::after {
+    width: 220px;
+    height: 220px;
+
+    bottom: -170px;
+    right: -20px;
 }
 
-.page-banner-description {
-  font-size: 15px;
-  margin: 0;
-  color: rgba(255, 255, 255, 0.95);
+/* Banner content */
+
+.revent-banner-content {
+    position: relative;
+
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+
+    box-sizing: border-box;
 }
+
+.revent-page-banner h1 {
+    margin: 0;
+
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.25;
+
+    color: #ffffff;
+    text-align: left;
+}
+
+.revent-page-banner .revent-banner-subtitle {
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.5;
+
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.revent-page-banner .revent-banner-eyebrow {
+    margin: 0 0 4px;
+
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Back arrow */
+
+.revent-banner-back {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 44px;
+    height: 44px;
+
+    margin: -8px 0 0;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.revent-banner-back svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.revent-banner-back:hover {
+    opacity: 0.75;
+}
+
+.revent-banner-back:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* Mobile */
 
 @media (max-width: 768px) {
-  .page-banner {
-    padding: 28px 20px;
-  }
+    .revent-page-banner {
+        padding: 26px 0;
+    }
 
-  .page-banner h1 {
-    font-size: 27px;
-  }
+    .revent-banner-content {
+        padding: 0 20px;
+    }
+
+    .revent-page-banner h1 {
+        font-size: 26px;
+    }
+
+    .revent-page-banner .revent-banner-subtitle {
+        font-size: 14px;
+    }
+
+    .revent-page-banner .revent-banner-eyebrow {
+        font-size: 12px;
+    }
 }
