@@ -1,17 +1,20 @@
+/* Simulator floating tab */
+
 .simulator-bubble {
     position: fixed;
-    z-index: 1001;
+    z-index: 9998;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    width: 68px;
-    height: 68px;
+    width: 48px;
+    height: 48px;
 
     padding: 0;
     border: none;
-    border-radius: 50%;
+    box-sizing: border-box;
+    overflow: visible;
 
     background: linear-gradient(
         135deg,
@@ -20,8 +23,9 @@
     );
 
     color: #ffffff;
+    opacity: 0.55;
 
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
 
     cursor: grab;
     touch-action: none;
@@ -29,46 +33,140 @@
     -webkit-user-select: none;
 
     transition:
-        box-shadow 0.2s ease,
-        filter 0.2s ease;
+        left 0.25s ease,
+        opacity 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
-.simulator-bubble:hover {
-    filter: brightness(1.08);
-    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.28);
+.simulator-bubble svg {
+    flex-shrink: 0;
+    pointer-events: none;
 }
 
-.simulator-bubble:active {
+/* Left edge */
+
+.simulator-bubble.simulator-dock-left {
+    border-radius: 0 12px 12px 0;
+    transform: translateX(-4px);
+}
+
+/* Right edge */
+
+.simulator-bubble.simulator-dock-right {
+    border-radius: 12px 0 0 12px;
+    transform: translateX(4px);
+}
+
+/* Simulator label */
+
+.simulator-bubble-label {
+    position: absolute;
+    top: 0;
+
+    display: flex;
+    align-items: center;
+
+    height: 100%;
+    padding: 0 14px;
+
+    background: #a51f30;
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+        opacity 0.2s ease,
+        visibility 0.2s ease;
+}
+
+.simulator-dock-left .simulator-bubble-label {
+    left: calc(100% - 8px);
+    border-radius: 0 12px 12px 0;
+}
+
+.simulator-dock-right .simulator-bubble-label {
+    right: calc(100% - 8px);
+    border-radius: 12px 0 0 12px;
+}
+
+/* Open state */
+
+.simulator-bubble.simulator-open {
+    opacity: 1;
+    transform: none;
+}
+
+/* Desktop hover */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .simulator-bubble:hover {
+        opacity: 1;
+        transform: none;
+
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    .simulator-bubble:not(.simulator-dragging):hover
+    .simulator-bubble-label {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* Dragging */
+
+.simulator-bubble.simulator-dragging {
+    opacity: 1;
+    transform: none;
+    border-radius: 12px;
+
     cursor: grabbing;
+    transition: none;
 }
+
+.simulator-dragging .simulator-bubble-label {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* Keyboard accessibility */
 
 .simulator-bubble:focus-visible {
-    outline: 3px solid #ee2722;
-    outline-offset: 4px;
-}
+    opacity: 1;
+    transform: none;
 
+    outline: 3px solid #ee2722;
+    outline-offset: 3px;
+}
+/* =========================
+   SIMULATOR PANEL
+========================= */
 
 .simulator-panel-wrapper {
     position: fixed;
-
     left: 24px;
     bottom: 115px;
+    z-index: 9997;
 
-    z-index: 1000;
-
-    width: min(400px, calc(100vw - 40px));
+    width: min(400px, calc(100vw - 48px));
     max-height: calc(100dvh - 140px);
 
     overflow-y: auto;
     overscroll-behavior: contain;
 
     background: #ffffff;
-
     border: 1px solid #e5e7eb;
     border-radius: 18px;
 
-    box-shadow:
-        0 12px 35px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
 }
 
 .simulator-panel-wrapper,
@@ -92,10 +190,12 @@
     border-radius: 18px;
 
     color: #202020;
-    font-family: "Inter", sans-serif;
+    font-family: inherit;
 
     overflow: visible;
 }
+
+/* Panel header */
 
 .simulator-panel-header {
     display: flex;
@@ -107,47 +207,40 @@
 
 .simulator-panel-header h2 {
     margin: 0;
-
     font-size: 23px;
     font-weight: 700;
     line-height: 1.3;
-
     color: #202020;
 }
 
 .simulator-demo-badge {
     padding: 6px 12px;
-
     background: #fde8ea;
     color: #c21f2b;
-
     border-radius: 20px;
-
     font-size: 13px;
     font-weight: 600;
 }
 
-
 .simulator-description {
     margin: 0;
-
     font-size: 15px;
     line-height: 1.6;
-
     color: #6b7280;
 }
-.simulator-panel label[for="payment-restriction"] {
-    display: block;
 
-    margin-bottom: -8px;
+/* Labels */
 
-    font-size: 14px;
+.simulator-panel label:not(.simulator-option) {
+    font-size: 15px;
     font-weight: 600;
-
     color: #374151;
 }
 
-.simulator-panel select {
+/* Dropdown and caller number input */
+
+.simulator-panel select,
+.simulator-panel input:not([type="checkbox"]) {
     display: block;
 
     width: 100%;
@@ -162,9 +255,8 @@
     color: #202020;
 
     font-family: inherit;
-    font-size: 14px;
+    font-size: 15px;
 
-    cursor: pointer;
     outline: none;
 
     transition:
@@ -172,11 +264,19 @@
         box-shadow 0.2s ease;
 }
 
-.simulator-panel select:focus {
+.simulator-panel select {
+    cursor: pointer;
+}
+
+.simulator-panel select:focus,
+.simulator-panel input:not([type="checkbox"]):focus {
     border-color: #c21f2b;
     box-shadow: 0 0 0 3px rgba(194, 31, 43, 0.1);
 }
 
+/* =========================
+   SIMULATION OPTIONS
+========================= */
 
 .simulator-options {
     display: flex;
@@ -198,12 +298,10 @@
     padding: 14px;
 
     background: #f7f8fa;
-
     border: 1px solid transparent;
     border-radius: 12px;
 
     color: #202020;
-
     font-size: 15px;
     font-weight: 500;
 
@@ -235,8 +333,9 @@
     overflow-wrap: anywhere;
 }
 
-
-/* ON/OFF Toggle Switch */
+/* =========================
+   TOGGLE SWITCHES
+========================= */
 
 .simulator-option input[type="checkbox"] {
     appearance: none;
@@ -261,7 +360,7 @@
     transition: background-color 0.25s ease;
 }
 
-/* White circular knob */
+/* Toggle knob */
 
 .simulator-option input[type="checkbox"]::before {
     content: "";
@@ -281,7 +380,8 @@
     transition: transform 0.25s ease;
 }
 
-/* ON state */
+/* Enabled state */
+
 .simulator-option input[type="checkbox"]:checked {
     background: #c21f2b;
 }
@@ -290,13 +390,14 @@
     transform: translateX(20px);
 }
 
-/* Keyboard accessibility */
-
 .simulator-option input[type="checkbox"]:focus-visible {
     outline: 3px solid rgba(194, 31, 43, 0.35);
     outline-offset: 3px;
 }
 
+/* =========================
+   RESET BUTTON
+========================= */
 
 .simulator-reset {
     display: flex;
@@ -335,9 +436,10 @@
 .simulator-reset svg {
     width: 18px;
     height: 18px;
-
     flex-shrink: 0;
 }
+
+/* Scrollbar */
 
 .simulator-panel-wrapper::-webkit-scrollbar {
     width: 6px;
@@ -352,19 +454,25 @@
     border-radius: 10px;
 }
 
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
 @media (max-width: 768px) {
 
     .simulator-panel-wrapper {
         left: 12px;
+        right: 12px;
 
         bottom: calc(
-            170px + env(safe-area-inset-bottom)
+            100px + env(safe-area-inset-bottom)
         );
 
-        width: min(380px, calc(100vw - 24px));
+        width: auto;
+        max-width: 400px;
 
         max-height: calc(
-            100dvh - 210px - env(safe-area-inset-bottom)
+            100dvh - 140px - env(safe-area-inset-bottom)
         );
     }
 
@@ -374,42 +482,37 @@
     }
 
     .simulator-panel-header h2 {
-        font-size: 20px;
+        font-size: 21px;
     }
 
     .simulator-description {
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .simulator-option {
         padding: 12px;
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .simulator-reset {
-        font-size: 13px;
+        font-size: 14px;
     }
 }
 
 @media (max-width: 400px) {
-
-    .simulator-bubble {
-        width: 60px;
-        height: 60px;
-    }
 
     .simulator-panel {
         padding: 16px;
     }
 
     .simulator-panel-header h2 {
-        font-size: 18px;
+        font-size: 20px;
     }
 
     .simulator-option {
         gap: 10px;
-        padding: 10px;
-        font-size: 13px;
+        padding: 12px;
+        font-size: 14px;
     }
 
     .simulator-option svg {
@@ -420,10 +523,40 @@
 
 @media (prefers-reduced-motion: reduce) {
 
-    .simulator-bubble,
     .simulator-option,
     .simulator-reset,
-    .simulator-panel select {
+    .simulator-panel select,
+    .simulator-option input[type="checkbox"],
+    .simulator-option input[type="checkbox"]::before {
+        transition: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .simulator-panel-wrapper {
+        left: 12px;
+        bottom: calc(170px + env(safe-area-inset-bottom));
+
+        width: min(380px, calc(100vw - 24px));
+
+        max-height: calc(
+            100dvh - 210px - env(safe-area-inset-bottom)
+        );
+    }
+}
+/* Mobile */
+
+@media (max-width: 768px) {
+    .simulator-bubble-label {
+        display: none;
+    }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .simulator-bubble,
+    .simulator-bubble-label {
         transition: none;
     }
 }
