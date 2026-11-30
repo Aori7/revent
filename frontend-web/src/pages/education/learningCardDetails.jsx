@@ -4,10 +4,10 @@ import {
   ArrowLeft, ArrowRight, Bookmark, BookmarkCheck, CheckCircle2,
   ChevronLeft, LockKeyhole, Play, ShieldAlert, ShieldCheck, Video
 } from 'lucide-react';
-import useDemoLearning, { LEARNING_STAGES } from '../hooks/useDemoLearning';
-import { awarenessCategories, lessonScenarios, scamTopics } from '../data/educationData';
-import { getAwarenessLevels } from '../services/readinessApi';
-import '../css/education.css';
+import useDemoLearning, { LEARNING_STAGES } from '../../hooks/useDemoLearning';
+import { awarenessCategories, lessonScenarios, scamTopics } from '../../data/educationData';
+import { getAwarenessLevels } from '../../services/readinessApi';
+import '../../css/education.css';
 
 const practiceOptions = [
   'Follow the request because the voice or video seems familiar',

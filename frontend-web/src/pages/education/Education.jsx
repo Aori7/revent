@@ -5,13 +5,13 @@ import {
   ChevronRight, CircleAlert, Flag, GraduationCap, Search, ShieldCheck,
   Sparkles, Video
 } from 'lucide-react';
-import EducationTopicCard from '../components/education/educationTopicCard';
-import useDemoLearning from '../hooks/useDemoLearning';
+import EducationTopicCard from '../../components/education/educationTopicCard';
+import useDemoLearning from '../../hooks/useDemoLearning';
 import {
   awarenessCategories, quickTips, scamTopics, topicCategories
-} from '../data/educationData';
-import { getAwarenessLevels } from '../services/readinessApi';
-import '../css/education.css';
+} from '../../data/educationData';
+import { getAwarenessLevels } from '../../services/readinessApi';
+import '../../css/education.css';
 
 const quickIcons = { flag: Flag, shield: ShieldCheck, video: Video, check: CheckCircle2 };
 

@@ -13,14 +13,14 @@ import {
 import {
     awarenessCategories,
     getAwarenessLevel
-} from '../data/educationData';
+} from '../../data/educationData';
 
 import {
     getReadinessQuestions,
     submitReadinessQuiz
-} from '../services/readinessApi';
+} from '../../services/readinessApi';
 
-import '../css/education.css';
+import '../../css/education.css';
 
 function ReadinessCheck() {
     const [questions, setQuestions] = useState([]);

@@ -133,18 +133,6 @@
   font-weight: 850;
 }
 
-.rw-hero {
-  background: linear-gradient(116deg, #fff 25%, #fff5f6 100%);
-  border: 1px solid #f0e0e3;
-  border-radius: 18px;
-  padding: 29px 34px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  margin-bottom: 16px;
-}
-
 .rw-hero h2 {
   font-size: clamp(22px,3.1vw,31px);
   margin: 6px 0 8px;
@@ -155,40 +143,6 @@
   color: var(--rw-muted);
   font-size: 15px;
   margin: 0;
-}
-
-.rw-hero-gift {
-  color: #e30613;
-  position: relative;
-  flex: 0 0 230px;
-  width: 230px;
-  height: 230px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #ffe5e8;
-  border-radius: 20px;
-  transform: rotate(-4deg);
-}
-
-.rw-hero-gift > svg:first-child {
-  width: 160px;
-  height: 160px;
-  padding: 30px;
-  background: #fff;
-  color: #c7192b;
-  border-radius: 32px;
-  transform: rotate(12deg);
-  box-shadow: 0 15px 28px rgba(185, 16, 33, 0.15);
-}
-
-.rw-hero-gift > svg + svg {
-  position: absolute;
-  top: 15px;
-  right: 12px;
-  width: 40px;
-  height: 40px;
-  color: #df1725;
 }
 
 /* Points balance */
@@ -1376,4 +1330,130 @@
     object-fit: contain;
     padding: 5px;
     background: #ffffff;
+}
+
+
+/* My Points — main balance highlight */
+
+.rw-home-page .rw-points-strip {
+    background: #ffffff;
+    border: 1px solid #e1e4e8;
+    border-radius: 18px;
+
+    min-height: 170px;
+    padding: 30px 34px;
+    margin-bottom: 36px;
+
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    box-shadow: 0 4px 16px rgba(20, 28, 40, 0.035);
+}
+
+/* Points icon */
+
+.rw-home-page .rw-points-seal {
+    width: 76px;
+    height: 76px;
+    flex: 0 0 76px;
+
+    border-radius: 18px;
+    background: #fff2f3;
+    border: none;
+    color: #c21f32;
+}
+
+.rw-home-page .rw-points-seal svg {
+    width: 34px;
+    height: 34px;
+}
+
+/* Balance text */
+
+.rw-home-page .rw-points-copy {
+    gap: 5px;
+}
+
+.rw-home-page .rw-points-copy > span {
+    font-size: 17px;
+    font-weight: 600;
+    color: #252a33;
+}
+
+.rw-home-page .rw-points-copy strong {
+    font-size: 46px;
+    font-weight: 750;
+    line-height: 1.15;
+    color: #171b24;
+    letter-spacing: -0.03em;
+}
+
+.rw-home-page .rw-points-copy strong small {
+    font-size: 20px;
+    font-weight: 500;
+    color: #626b78;
+    letter-spacing: normal;
+}
+
+.rw-home-page .rw-points-copy > small {
+    font-size: 14px;
+    color: #747b87;
+}
+
+/* Arrow */
+
+.rw-home-page .rw-points-arrow {
+    color: #737b87;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+    .rw-home-page .rw-points-strip {
+        min-height: 145px;
+        padding: 22px;
+        gap: 16px;
+    }
+
+    .rw-home-page .rw-points-seal {
+        width: 58px;
+        height: 58px;
+        flex-basis: 58px;
+    }
+
+    .rw-home-page .rw-points-seal svg {
+        width: 27px;
+        height: 27px;
+    }
+
+    .rw-home-page .rw-points-copy strong {
+        font-size: 38px;
+    }
+
+    .rw-home-page .rw-points-copy > span {
+        font-size: 15px;
+    }
+}
+
+.rw-points-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 12px;
+}
+
+.rw-points-actions .rw-history-link,
+.rw-points-actions .rw-how-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  white-space: nowrap;
 }

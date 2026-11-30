@@ -1,5 +1,5 @@
 import { Gift, Sparkles, ArrowRight } from 'lucide-react';
-import '../../css/rewards-card.css';
+import '../../css/rewards/rewards-card.css';
 
 function RewardsCard() {
   const rewardPoints = 2450;

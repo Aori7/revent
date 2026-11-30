@@ -20,11 +20,11 @@ import Signup from "./pages/Signup";
 import Accounts from "./pages/Accounts";
 import Transfer from "./pages/Transfer";
 import Cards from "./pages/Cards";
-import Rewards from "./pages/Rewards";
-import Education from "./pages/Education";
-import LearningCardDetails from "./pages/learningCardDetails";
-import AwarenessLevel from "./pages/awarenessLevel";
-import ReadinessCheck from "./pages/readinessCheck";
+import Rewards from "./pages/rewards/Rewards";
+import Education from "./pages/education/Education";
+import LearningCardDetails from "./pages/education/learningCardDetails";
+import AwarenessLevel from "./pages/education/awarenessLevel";
+import ReadinessCheck from "./pages/education/readinessCheck";
 import More from "./pages/More";
 
 import TransactionDetails from "./pages/TransactionDetails";

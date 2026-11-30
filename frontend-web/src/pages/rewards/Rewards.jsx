@@ -1,12 +1,12 @@
 import { Route, Routes } from 'react-router-dom';
-import RewardsHome from './rewards/rewardsHome';
-import MyRewards from './rewards/myRewards';
-import MyPoints from './rewards/myPoints';
-import RewardCatalog from './rewards/rewardCatalog';
-import RewardDetails from './rewards/rewardDetails';
-import RedemptionSuccess from './rewards/redemptionSuccess';
-import EarnPoints from './rewards/earnPoints';
-import '../css/rewards.css';
+import RewardsHome from './rewardsHome';
+import MyRewards from './myRewards';
+import MyPoints from './myPoints';
+import RewardCatalog from './rewardCatalog';
+import RewardDetails from './rewardDetails';
+import RedemptionSuccess from './redemptionSuccess';
+import EarnPoints from './earnPoints';
+import '../../css/rewards/rewards.css';
 
 export default function Rewards() {
   return (
