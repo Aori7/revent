@@ -6,203 +6,274 @@
 
 **Bank Smarter. Stay Safer.**
 
-*A smarter banking experience, designed to keep you one step ahead of scams.*
+*A digital banking prototype designed to help users recognise scams and make safer financial decisions.*
 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
+**OCBC BYTEHackz 2026 · Full Stack Development Project (FSDP)**
 
 </div>
 
----
+## Overview
 
-## About
+REVENT is a student-developed digital banking prototype exploring how scam prevention can be integrated into everyday banking. It combines simulated banking, contextual payment safety checks, AI-assisted scam analysis and interactive education to help users recognise suspicious situations before making financial decisions.
 
-REVENT is a student-developed digital banking prototype focused on scam prevention, smarter transactions and safer financial decisions. Developed for the Full Stack Development Project (FSDP), it helps users recognise AI-powered scams, build scam awareness and practise safer banking habits.
+Developed by a multidisciplinary student team, REVENT explores the concept of a meaningful moment of friction: introducing relevant safety checks when a payment presents potential warning signs, rather than relying solely on generic warnings.
 
-> This application is an educational simulation. It does not process real banking transactions or issue real vouchers.
+> REVENT is an educational prototype, not an official OCBC banking product. It does not process real banking transactions or issue real vouchers. AI assessments are informational and cannot guarantee that a message or recipient is safe.
 
-## Live Demo
+## Application Preview
 
-Try REVENT directly in your web browser using the hosted application. 
+<!-- Add actual screenshots here after uploading them to docs/screenshots/. Example:
+![Banking dashboard](docs/screenshots/dashboard.png)
+![Payment review](docs/screenshots/payment-review.png)
+![Riri scam assistant](docs/screenshots/riri.png)
+-->
 
-**Website:** 
+## Key Features
 
-### Demo Login Credentials
+| Module | Functionality |
+|---|---|
+| Digital banking | Account overview, cards and transaction history |
+| Transfers | PayNow, bank transfer, Scan & Pay and scheduled transfer interfaces |
+| Recipient management | Saved recipients, simulated cooling-off periods and suspicious recipient reporting |
+| Payment safety | Recipient payment history, contextual safety questions, risk assessment, warnings and payment review |
+| Riri AI assistant | Conversational scam guidance and suspicious-message analysis using IBM watsonx.ai |
+| Scam education | Learning content and readiness assessments |
+| Rewards | Simulated rewards and redemption experiences |
+| Scenario simulator | Simulated risk conditions for exploring safety interventions |
 
-| Credential | Details |
-| --- | --- |
-| Access Code | 100009 |
-| PIN | 123456 |
+### Payment Safety Workflow
 
-### How to Access REVENT
+The payment-review module combines recipient history and server-side checks with contextual questions and acknowledgement workflows. Depending on the assessment, the application can request further review or block a payment action. The prototype also includes client-side simulations of recipient cooling-off periods and other banking interactions.
 
-1. Open the deployed website using the link above.
-2. Enter the demo access code and PIN.
-3. Explore the simulated banking, scam education, and rewards features.
-
-Alternatively, register your own account if you would like a separate learning experience.
-
-The demo account is shared, so its learning progress. Use fictional information only and do not enter real banking credentials or sensitive personal data.
-
-## Tech Stack
-
-| Layer | Technology |
-| --- | --- |
-| Frontend | React, Vite, JavaScript, CSS |
-| Backend | Node.js, Express |
-| Database and authentication | Supabase (PostgreSQL, Supabase Auth) |
-| AI scam analysis | IBM watsonx.ai |
-| Registration email delivery | Supabase Auth with Mailjet SMTP |
-
-### 1. Prerequisites
-
-Install the following before starting:
-
-- [Node.js](https://nodejs.org/) and npm
-- [Git](https://git-scm.com/)
-- [Visual Studio Code](https://code.visualstudio.com/)
-
-Verify that Node.js, npm and Git are installed:
-
-```powershell
-node -v
-npm -v
-git --version
+```mermaid
+flowchart TD
+    A["Enter payment details"] --> B["Retrieve recipient history and assess risk"]
+    B --> C{"Payment blocked?"}
+    C -->|Yes| D["Display safety warning"]
+    C -->|No| E{"Additional review required?"}
+    E -->|Yes| F["Contextual questions and acknowledgement"]
+    E -->|No| G["Continue payment review"]
+    F --> G
+    G --> H["Simulated confirmation"]
 ```
 
-### 2. Clone the Repository
+This diagram is a conceptual overview of the payment-review experience, not a complete state machine for every transfer type.
 
-Open PowerShell or the VS Code terminal and run:
+## Technology Stack
 
-```powershell
-git clone https://github.com/Aori7/revent-simulator.git
-cd revent-simulator
-code .
+| Layer | Technologies |
+|---|---|
+| Frontend | React, Vite, JavaScript, CSS, React Router |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL through Supabase |
+| Authentication | Supabase Auth, Argon2 PIN hashing |
+| AI integration | IBM watsonx.ai |
+| Additional libraries | Lucide React, Tesseract.js |
+| Testing | Node.js test runner, node:assert |
+| Development tools | Git, GitHub, ESLint, concurrently |
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    subgraph Frontend["Presentation Layer"]
+        A["React and Vite Web Application"]
+        B["Banking, Payment Review, Riri and Education"]
+        A --- B
+    end
+    subgraph Backend["Application Layer"]
+        C["Express REST API"]
+        D["Authentication and Rate Limiting"]
+        E["Routes and Controllers"]
+        F["Risk, PIN and AI Services"]
+        C --> D --> E --> F
+    end
+    subgraph Data["Data and External Services"]
+        G["Supabase Auth"]
+        H[("Supabase PostgreSQL and RPC Functions")]
+        I["IBM watsonx.ai"]
+    end
+    A <-->|HTTP and JSON| C
+    D --> G
+    E <--> H
+    F <--> H
+    F <--> I
 ```
 
-### 3. Project Structure
+The architecture diagram represents the main components and integrations. Middleware is applied where required; some prototype interactions use browser storage rather than the backend.
+
+## Technical Highlights
+
+- Modular Express routes, controllers, services and middleware.
+- Authenticated banking and payment-review endpoints with user-scoped data access.
+- Server-side payment validation, recipient history retrieval and risk assessment.
+- Supabase RPC integration for database-backed payment-review operations.
+- Argon2-based PIN hashing and rate limiting for login and AI requests.
+- Reusable React components, hooks and feature-specific utilities.
+- Automated tests for payment-review validation and recipient-history logic.
+
+## API Overview
+
+| Route group | Purpose |
+|---|---|
+| `/api/auth` | Registration, login, logout and session verification |
+| `/api/banking` | Account overview and transaction details |
+| `/api/payment-review` | Saved reviews, recipient history and review actions |
+| `/api/scam` | AI scam analysis, follow-up and conversation |
+| `/api/readiness` | Readiness assessments |
+| `/api/learning` | Learning content and progress |
+| `/api/rewards` | Rewards functionality |
+
+## Project Structure
 
 ```text
-revent-simulator/
-├── .gitignore                       # Excludes credentials and generated files
-├── README.md                        # Project overview, demo access and setup guide
-│
-├── backend/                         
-│   ├── app.js                       # Express application entry point and route registration
-│   ├── package.json                 # Backend dependencies and scripts
-│   ├── .env                         # Local environment variables (not committed)
-│   ├── config/                      # External service configuration
-│   │   └── supabaseAdmin.js         
-│   │
-│   ├── controllers/                 # Request validation and API responses
-│   │
-│   ├── routes/                      # API endpoint definitions        
-│   │
-│   └── middlewares/                 # Shared request processing and access control
-│
-└── frontend-web/                    # React and Vite web application
-    ├── package.json                 # Frontend dependencies and scripts
-    ├── public/                      # Static assets served directly by Vite
-    │
-    └── src/                         # React source code
-        ├── assets/                  # Images, icons and visual resources
-        │
-        ├── components/              # Reusable user interface components
-        │
-        ├── css/                     # Feature-specific stylesheets
-        │
-        ├── data/                    # Frontend content and display metadata
-        │
-        ├── hooks/                   # Reusable React state and feature logic
-        │
-        ├── services/                # Frontend API request functions
-        │
-        └── pages/                   # Application screens and feature routes
-        │
-        └── utils/                   # Reusable frontend utility functions
-        ├── App.jsx                  # Main application and routing
-        └── main.jsx                 # React application entry point
-    │
-    ├── tests/                       # Automated functional tests
-    │
-    ├── .gitignore
-    ├── eslint.config.js             # Code quality and linting configuration
-    ├── index.html                   # HTML entry point
-    ├── package-lock.json            # Locked dependency versions
-    ├── package.json                 # Dependencies and npm scripts
-    └── vite.config.js               # Development and build configuration
+revent/
+├── backend/
+│   ├── config/          # Supabase configuration
+│   ├── controllers/     # Request handling
+│   ├── middlewares/     # Authentication middleware
+│   ├── routes/          # API routes
+│   ├── services/        # Risk assessment, PIN and AI logic
+│   ├── scripts/         # Development utilities
+│   ├── tests/           # Backend tests
+│   ├── app.js
+│   └── package.json
+├── frontend-web/
+│   ├── public/          # Static assets
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── css/
+│   │   ├── data/
+│   │   ├── hooks/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── utils/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── tests/
+│   ├── vite.config.js
+│   └── package.json
+├── package.json
+└── README.md
 ```
 
-### 4. Install Dependencies
+## Team
 
-Install the backend and frontend dependencies separately. Run the following commands from the repository root:
+REVENT was developed by a multidisciplinary team of five students from the School of InfoComm Technology at Ngee Ann Polytechnic for OCBC BYTEHackz 2026.
 
-```powershell
-cd backend
+| Team Member | Specialisation |
+|---|---|
+| Adawiyah | Software Engineering |
+| Megan | Cloud Computing |
+| Sankari | Artificial Intelligence |
+| Tiara | Enterprise Computing |
+| Joelle | Enterprise Computing |
+
+The team brings together expertise across software engineering, artificial intelligence, cloud computing and enterprise computing to develop an integrated digital banking solution focused on scam prevention and digital trust.
+
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 22.12+ and npm (use a supported LTS release)
+- Git
+- An authorised Supabase project with the required database schema and RPC functions
+- IBM watsonx.ai credentials for AI features
+
+### 1. Clone and install
+
+Clone this repository using its GitHub Code button, then open a terminal in the cloned repository root.
+
+```bash
 npm install
-cd ../frontend-web
-npm install
-cd ..
+npm run install:all
 ```
 
-### 5. Configure Environment Variables
+### 2. Configure the backend
 
-#### Backend
-
-Create a file named `.env` inside the `backend` directory. Obtain the approved configuration from the team through a secure channel.
-
-The following is an illustrative template, not a verified list of every variable in the current branch. Replace placeholders with the team's values and use the exact names expected by the checked-out code. 
+Create `backend/.env` using the following template. Obtain authorised project configuration securely from the team.
 
 ```dotenv
-
-# Supabase
-SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
+VITE_SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=YOUR_PUBLISHABLE_KEY
 SUPABASE_SECRET_KEY=YOUR_BACKEND_SECRET_KEY
-
-# PIN authentication
 PIN_PEPPER=YOUR_EXISTING_SHARED_PIN_PEPPER
-
-# IBM watsonx.ai
 IBM_API_KEY=YOUR_IBM_API_KEY
 IBM_PROJECT_ID=YOUR_IBM_PROJECT_ID
-IBM_WATSONX_URL=YOUR_IBM_WATSONX_URL
 IBM_MODEL_ID=YOUR_IBM_MODEL_ID
-IBM_REGION=YOUR_IBM_REGION
+IBM_REGION=us-south
+PORT=3000
+FRONTEND_URL=http://localhost:5173
+NODE_ENV=development
 ```
 
-### 6. Run the Application
+Never commit `.env` files, secret keys or PIN peppers. The database schema and RPC migrations are not currently included in this repository snapshot, so a new Supabase project cannot be fully initialised from these files alone.
 
-Both the backend and frontend must be running at the same time. Open two separate terminals in VS Code, starting from the repository root.
+### 3. Start the application
 
-#### Terminal 1 — Backend
+From the repository root:
 
-```powershell
+```bash
+npm run dev
+```
+
+Alternatively, use separate terminals:
+
+```bash
+# Terminal 1
 cd backend
-node app.js
+npm run dev
 ```
 
-Expected backend address: `http://localhost:3000`
-
-Keep this terminal open while using the application.
-
-#### Terminal 2 — Frontend
-
-```powershell
+```bash
+# Terminal 2
 cd frontend-web
 npm run dev
 ```
 
-Expected frontend address: [http://localhost:5173](http://localhost:5173)
+- Frontend: http://localhost:5173
+- Backend: http://localhost:3000
 
-Stop either development server with `Ctrl+C` in its terminal.
+### 4. Access the application
+
+Use an authorised test account or register using fictional information where registration is configured. Never enter real banking credentials or sensitive personal information.
+
+## Testing
+
+From the repository root:
+
+```bash
+node --test backend/tests/*.test.js
+```
+
+```bash
+cd frontend-web
+npm test
+npm run lint
+npm run build
+```
+
+The repository includes tests for payment-review validation and recipient payment history. Some existing tests currently fail and require review following changes to payment validation and test fixtures. The backend's default `npm test` script is not yet configured to run its test suite.
+
+## Project Status and Limitations
+
+REVENT is an ongoing educational prototype. Some banking workflows, recipient reports and cooling-off interactions are simulated locally. Database-backed features require the team's Supabase schema and configuration. Some API URLs currently target localhost and require configuration changes for hosted deployment. No live financial services are connected.
+
+## Acknowledgements
+
+Developed for OCBC BYTEHackz 2026 and the Full Stack Development Project module at Ngee Ann Polytechnic. Third-party brands and assets are used in an educational context; their presence does not imply endorsement or affiliation.
 
 <div align="center">
 
-*Currently under development*
-
-Developed as an educational FSDP prototype.
+**REVENT | Bank Smarter. Stay Safer.**
 
 </div>
