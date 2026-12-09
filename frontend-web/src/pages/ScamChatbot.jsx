@@ -284,16 +284,18 @@ export default function ScamChatbot() {
       );
 
       if (acknowledgement) {
-        setMessages([
-          ...updatedMessages,
-          {
-            role: "assistant",
-            content: acknowledgement
-          }
-        ]);
+  const assistantMessage = {
+    role: "assistant",
+    content: acknowledgement
+  };
 
-        return;
-      }
+  setMessages([
+    ...updatedMessages,
+    assistantMessage
+  ]);
+
+  return assistantMessage;
+}
 
       const history = prepareHistory(
         updatedMessages
@@ -371,10 +373,12 @@ export default function ScamChatbot() {
         }
       }
 
-      setMessages([
+            setMessages([
         ...updatedMessages,
         assistantMessage
       ]);
+
+      return assistantMessage;
 
     } catch (err) {
       setMessages(messages);
