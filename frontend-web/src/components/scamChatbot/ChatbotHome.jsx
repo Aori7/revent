@@ -17,6 +17,7 @@ import RiriIdle from "../../assets/riri/riri-wave.webp";
 import MessageInput from "./MessageInput";
 import ImageUploadNotice from "./ImageUploadNotice";
 import RiriAnalysisCard from "./RiriAnalysisCard";
+import LiveVoiceChat from "./LiveVoiceChat";
 
 export default function ChatbotHome({
   message,
@@ -31,11 +32,17 @@ onReset,
   const [processing, setProcessing] = useState(false);
   const [listening, setListening] = useState(false);
   const [voiceError, setVoiceError] = useState("");
+  const [liveVoiceOpen, setLiveVoiceOpen] = useState(false);
 
   const bottomRef = useRef(null);
   const recognitionRef = useRef(null);
 
-  const busy = loading || processing || listening;
+  const busy =
+  loading ||
+  processing ||
+  listening ||
+  liveVoiceOpen;
+  
 
   useEffect(() => {
     if (messages.length) {
@@ -338,6 +345,20 @@ onReset,
 
               {listening ? "Stop" : "Speak"}
             </button>
+
+            <button
+  type="button"
+  className="riri-live-launch"
+  disabled={busy || !!message.trim()}
+  onClick={() => {
+    window.speechSynthesis?.cancel();
+    setVoiceError("");
+    setLiveVoiceOpen(true);
+  }}
+>
+  <Phone size={20} />
+  Talk to Riri
+</button>
           </div>
 
           <p className="scam-attachment-hint">
@@ -385,7 +406,15 @@ onReset,
         <p className="scam-disclaimer scam-centered">
           Riri provides guidance, not a guarantee of safety.
         </p>
-      </section>
+            </section>
+
+      {liveVoiceOpen && (
+        <LiveVoiceChat
+          onSend={onSend}
+          onClose={() => setLiveVoiceOpen(false)}
+        />
+      )}
+
     </>
   );
 }
