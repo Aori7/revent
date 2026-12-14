@@ -1,4 +1,3 @@
-
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 
@@ -26,19 +25,9 @@ test("normalizes payment details", () => {
     },
   });
 
-  assert.equal(
-    result.payment.recipientNumber,
-    "91234567"
-  );
-
-  assert.equal(
-    result.payment.recipientName,
-    "Demo Seller"
-  );
-
-  assert.ok(
-    !("customerId" in result.payment)
-  );
+  assert.equal(result.payment.recipientNumber, "91234567");
+  assert.equal(result.payment.recipientName, "Demo Seller");
+  assert.ok(!("customerId" in result.payment));
 });
 
 test("rejects an invalid payment amount", () => {
@@ -75,10 +64,7 @@ test("allows partially completed answers to be saved", () => {
     false
   );
 
-  assert.equal(
-    answers.extraFee,
-    "yes"
-  );
+  assert.equal(answers.extraFee, "yes");
 });
 
 test("rejects incomplete reviews", () => {
@@ -90,20 +76,28 @@ test("rejects incomplete reviews", () => {
         },
         true
       ),
-    /Answer all/
+    /Complete all safety questions/
   );
 });
 
 test("requires conditional questions", () => {
   const visible = visibleAnswerIds({
-    extraFee: "yes",
-    source: "social",
-    urgency: "yes",
+    purpose: "shopping",
   });
 
-  assert.ok(visible.includes("disclosed"));
-  assert.ok(visible.includes("reviews"));
-  assert.ok(visible.includes("secrecy"));
+  assert.deepEqual(visible, [
+    "purpose",
+    "disclosed",
+    "identity",
+    "urgency",
+  ]);
+
+  const largePayment = visibleAnswerIds(
+    { purpose: "shopping" },
+    { largeAmount: true }
+  );
+
+  assert.ok(largePayment.includes("amountConfirmed"));
 });
 
 test("rejects invalid answer options", () => {
@@ -128,8 +122,5 @@ test("clears answers for hidden questions", () => {
     false
   );
 
-  assert.equal(
-    answers.reviews,
-    ""
-  );
+  assert.equal(answers.reviews, "");
 });
