@@ -1,0 +1,25 @@
+name: REVENT CI
+
+on:
+  push:
+    branches: [practice/github-actions]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run payment validation tests
+        working-directory: backend
+        run: node --test tests/paymentReviewValidation.test.js
