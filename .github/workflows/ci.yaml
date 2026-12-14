@@ -2,7 +2,7 @@ name: REVENT CI
 
 on:
   push:
-    branches: [practice/github-actions]
+    branches: [testing/github-actions]
 
 permissions:
   contents: read
