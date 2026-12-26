@@ -1,6 +1,9 @@
 "use strict";
 
 const db = require("../config/supabaseAdmin");
+const { predictTransactionRisk } = require("./mlRiskClient");
+
+const ML_REVIEW_THRESHOLD = 0.5;
 
 const FIRST_RECIPIENT_THRESHOLD = 500;
 
@@ -202,15 +205,71 @@ async function assessServerPaymentRisk(userId, payment) {
         ? "Multiple recent transfers detected. Payment is temporarily blocked."
         : "";
 
+  // ML features must be constructed server-side, never from browser-provided flags.
+  // The current database queries do not establish call/screen-share state,
+  // failed login count, or a historical spending average. Neutral placeholders
+  // keep the prototype runnable, but the response explicitly marks them as
+  // unavailable. DO NOT treat this as a fully informed fraud assessment.
+  const unavailableSignals = [
+    "is_active_call",
+    "is_screen_sharing",
+    "amount_vs_average",
+    "recent_failed_logins",
+  ];
+
+  const mlInput = {
+    amount,
+    is_new_recipient: isNewRecipient,
+    is_active_call: false,
+    is_screen_sharing: false,
+    recipient_reported: verifiedScamReport,
+    amount_vs_average: 1,
+    recent_failed_logins: 0,
+  };
+
+  let prediction;
+  try {
+    prediction = await predictTransactionRisk(mlInput);
+  } catch (error) {
+    unavailable("ml-prediction", error);
+  }
+
+  if (
+    typeof prediction.mandatory_hold !== "boolean" ||
+    !Array.isArray(prediction.risk_signals) ||
+    !prediction.risk_signals.every((item) => typeof item === "string") ||
+    ![0, 1].includes(prediction.predicted_class)
+  ) {
+    unavailable("ml-prediction", new Error("Invalid ML prediction fields."));
+  }
+
+  // Existing hard blocks always win. The ML model can require additional
+  // review, but its synthetic-data score never authorises a blocked payment.
+  const mlHold = prediction.mandatory_hold === true;
+  const finalBlocked = blocked || mlHold;
+  const finalReason = reason || (mlHold
+    ? "Additional payment safety verification is required."
+    : "");
+
   return {
-    blocked,
-    reason,
+    blocked: finalBlocked,
+    reason: finalReason,
     isNewRecipient,
     firstTimeRecipient,
     verifiedScamReport,
     rapidTransfers,
     score,
-    requiresReview: score >= 30 || blocked,
+    requiresReview:
+      score >= 30 || finalBlocked ||
+      prediction.model_score >= ML_REVIEW_THRESHOLD,
+    ml: {
+      modelScore: prediction.model_score,
+      predictedClass: prediction.predicted_class,
+      mandatoryHold: mlHold,
+      riskSignals: prediction.risk_signals,
+      unavailableSignals,
+      assessmentCompleteness: "partial",
+    },
   };
 }
 
