@@ -5,6 +5,7 @@ import {
   Smartphone,
   Zap,
   RotateCcw,
+  Wallet,
 } from "lucide-react";
 import { useState } from "react";
 import { setRestriction } from "../../utils/demoSession";
@@ -42,6 +43,31 @@ const riskOptions = [
 
 export default function SimulatorPanel() {
   const restriction = usePaymentRestriction();
+  const [moneyAmount, setMoneyAmount] = useState('500');
+  const [moneyBusy, setMoneyBusy] = useState(false);
+  const [moneyMessage, setMoneyMessage] = useState('');
+  async function adjustMoney(direction) {
+    setMoneyBusy(true); setMoneyMessage('');
+    try {
+      const token = sessionStorage.getItem('reventAccessToken');
+      if (!token) throw new Error('Please log in again.');
+      const overview = await fetch('/api/banking/overview', {headers:{Authorization:`Bearer ${token}`},cache:'no-store'});
+      const overviewData = await overview.json();
+      if (!overview.ok) throw new Error(overviewData.error || 'Unable to load account.');
+      const accountId = Number(overviewData.accounts?.[0]?.account_id);
+      if (!Number.isSafeInteger(accountId)) throw new Error('No bank account found.');
+      const response = await fetch('/api/simulator/money', {
+        method:'POST', headers:{'Content-Type':'application/json',Authorization:`Bearer ${token}`},
+        body:JSON.stringify({accountId,amount:moneyAmount,direction})
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error || 'Adjustment failed.');
+      setMoneyMessage(`Saved! New balance: S$${Number(result.balance).toFixed(2)}`);
+      window.dispatchEvent(new Event('revent-balance-updated'));
+    } catch (error) { setMoneyMessage(error.message); }
+    finally { setMoneyBusy(false); }
+  }
+
 
   const { triggers, toggleTrigger, resetTriggers } = useSimulator();
   const [callerNumber, setCallerNumber] = useState(
@@ -64,6 +90,19 @@ export default function SimulatorPanel() {
         features.
       </p>
 
+      <section className="simulator-money-controls" style={{padding:16,border:'1px solid #ddd',borderRadius:12,marginBottom:20}}>
+        <h3><Wallet size={20} style={{verticalAlign:'middle'}} /> Simulated GIRO</h3>
+        <p>These adjustments are saved in Supabase. No real money moves.</p>
+        <label htmlFor="simulator-money-amount">Amount (SGD)</label>
+        <input id="simulator-money-amount" inputMode="decimal" value={moneyAmount}
+          onChange={e=>setMoneyAmount(e.target.value)} placeholder="500.00"
+          style={{width:'100%',padding:10,margin:'8px 0'}} />
+        <div style={{display:'flex',gap:8}}>
+          <button type="button" disabled={moneyBusy} onClick={()=>adjustMoney('CREDIT')}>Add Money</button>
+          <button type="button" disabled={moneyBusy} onClick={()=>adjustMoney('DEBIT')}>Remove Money</button>
+        </div>
+        {moneyMessage && <p role="status">{moneyMessage}</p>}
+      </section>
       <label htmlFor="payment-restriction">Payment restriction (demo)</label>
 
       <select
