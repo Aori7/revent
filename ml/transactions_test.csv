@@ -1,0 +1,801 @@
+amount,is_new_recipient,is_active_call,is_screen_sharing,recipient_reported,amount_vs_average,recent_failed_logins,is_scam,scam_type,scenario_description,source_reference,data_origin,scenario_id,split
+17577.93,1,0,0,0,2.18,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0000,test
+8774.71,1,1,0,0,4.09,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0005,test
+10299.04,1,1,0,0,4.23,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0010,test
+14752.93,1,1,0,0,9.2,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0015,test
+11235.35,1,1,0,0,3.92,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0020,test
+2669.12,1,1,0,0,7.1,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0025,test
+4354.26,1,1,0,0,0.35,1,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0030,test
+4300.78,1,0,1,0,0.54,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0035,test
+16217.38,1,1,0,0,3.05,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0040,test
+7501.58,1,1,0,0,6.81,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0045,test
+11806.61,0,1,0,0,2.72,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0050,test
+405.64,1,1,0,0,6.24,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0055,test
+7784.67,1,0,0,0,0.74,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0060,test
+12681.81,1,0,0,0,1.57,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0065,test
+4277.44,1,1,1,0,1.23,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0070,test
+3457.07,1,1,1,0,3.08,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0075,test
+13889.92,0,1,0,0,2.06,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0080,test
+12907.67,1,1,0,0,2.02,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0085,test
+5634.88,1,1,1,0,2.84,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0090,test
+7705.86,1,1,0,0,2.93,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0095,test
+10855.01,1,1,0,0,3.9,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0100,test
+3076.35,1,1,0,0,4.77,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0105,test
+7406.53,0,0,0,0,3.49,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0110,test
+13871.62,1,1,0,0,2.02,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0115,test
+14411.73,1,1,0,0,0.93,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0120,test
+5584.66,1,1,0,0,3.42,1,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0125,test
+12148.43,1,1,0,0,2.28,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0130,test
+14229.41,1,1,0,0,2.76,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0135,test
+711.55,1,1,0,0,0.84,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0140,test
+3079.84,1,0,1,0,8.65,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0145,test
+2346.95,1,1,1,0,1.16,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0150,test
+4542.44,1,1,1,0,2.23,1,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0155,test
+12088.48,1,0,0,0,1.25,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0160,test
+13961.28,1,1,0,0,1.71,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0165,test
+14233.78,1,1,0,0,7.71,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0170,test
+2422.0,1,1,1,0,2.21,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0175,test
+3415.46,1,1,0,0,1.31,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0180,test
+3994.55,1,0,0,0,1.4,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0185,test
+5960.85,1,1,0,0,2.18,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0190,test
+12080.7,1,0,0,0,11.73,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0195,test
+9886.01,1,0,1,0,3.18,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0200,test
+13644.16,1,1,0,0,3.81,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0205,test
+7512.44,1,1,0,0,1.25,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0210,test
+7792.16,1,1,0,0,5.59,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0215,test
+14506.69,1,0,0,0,3.36,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0220,test
+5221.84,1,1,0,0,4.15,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0225,test
+12753.13,1,1,0,0,3.32,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0230,test
+1757.88,1,1,0,0,1.67,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0235,test
+1657.63,1,0,0,0,2.04,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0240,test
+5694.34,1,1,0,0,5.34,0,1,government_impersonation,official requests transfer to safe account,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,government_impersonation_0245,test
+7604.47,1,1,0,0,5.68,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0000,test
+7784.86,1,1,0,0,3.7,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0005,test
+1267.39,1,0,1,0,1.08,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0010,test
+7627.04,1,1,0,0,1.34,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0015,test
+11052.1,1,1,0,0,0.67,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0020,test
+9618.69,1,0,1,0,1.71,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0025,test
+6509.07,1,1,0,0,4.29,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0030,test
+5584.9,1,1,0,1,1.63,1,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0035,test
+5059.4,1,0,0,0,15,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0040,test
+1657.58,1,1,0,0,0.86,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0045,test
+11711.81,1,1,0,0,2.35,1,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0050,test
+11353.82,1,0,0,0,3.87,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0055,test
+10711.2,1,1,0,0,1.87,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0060,test
+7649.79,1,1,0,0,2.25,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0065,test
+10149.18,1,1,0,0,6.12,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0070,test
+8445.78,1,1,0,0,1.19,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0075,test
+5847.34,1,1,0,0,2.4,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0080,test
+7843.52,1,1,0,0,1.01,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0085,test
+9857.21,1,1,1,0,5.14,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0090,test
+7050.36,1,1,0,0,4.38,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0095,test
+9362.08,1,1,0,0,5.78,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0100,test
+3520.0,1,1,0,0,1.87,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0105,test
+8717.17,1,1,1,0,1.48,1,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0110,test
+332.87,1,1,0,0,1.01,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0115,test
+9378.24,1,1,0,0,1.62,1,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0120,test
+7630.45,1,0,0,0,2.73,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0125,test
+5939.05,0,1,1,0,3.7,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0130,test
+1533.7,1,1,1,0,2.11,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0135,test
+2960.38,0,1,0,0,4.06,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0140,test
+7426.75,1,1,0,0,11.75,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0145,test
+6158.44,1,0,0,0,5.77,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0150,test
+3793.96,1,0,1,0,2.11,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0155,test
+7378.36,1,1,0,0,1.55,1,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0160,test
+2132.92,1,1,0,0,2.55,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0165,test
+4304.88,1,1,1,0,4.68,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0170,test
+412.78,1,1,0,0,4.81,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0175,test
+9231.1,1,1,1,0,3.63,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0180,test
+10476.25,1,0,0,0,11.48,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0185,test
+1583.53,1,1,1,0,4.59,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0190,test
+9891.64,1,0,0,0,3.65,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0195,test
+4748.95,1,1,0,0,2.96,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0200,test
+9429.09,1,1,0,0,2.44,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0205,test
+4002.44,1,1,1,0,1.85,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0210,test
+6387.57,1,1,1,0,2.7,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0215,test
+6028.52,1,1,1,0,2.7,1,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0220,test
+10273.02,1,1,1,0,2.66,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0225,test
+10955.34,1,1,0,0,2.32,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0230,test
+5055.06,1,1,0,0,6.58,1,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0235,test
+9415.8,1,0,0,0,8.21,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0240,test
+3891.23,1,1,0,0,1.43,0,1,bank_impersonation,bank officer says move funds urgently,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,bank_impersonation_0245,test
+3431.39,1,0,0,0,5.44,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0000,test
+14652.39,1,1,0,0,5.72,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0005,test
+14136.63,1,0,0,0,5.13,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0010,test
+13578.35,1,0,0,0,2.34,1,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0015,test
+9170.65,1,0,0,0,1.51,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0020,test
+13992.53,1,0,0,1,5.65,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0025,test
+8260.63,1,0,0,0,2.27,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0030,test
+10785.8,1,0,0,0,1.95,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0035,test
+8428.05,1,0,0,0,2.13,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0040,test
+3428.33,1,0,0,0,3.55,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0045,test
+3788.41,1,1,0,0,5.26,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0050,test
+8619.5,1,0,0,0,2.49,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0055,test
+11157.01,1,1,0,0,8.02,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0060,test
+3382.64,0,0,0,0,4.95,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0065,test
+11715.08,1,1,0,0,8.98,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0070,test
+3667.66,1,1,0,0,3.62,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0075,test
+13648.21,1,0,0,0,7.45,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0080,test
+13573.65,1,0,0,0,7.82,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0085,test
+1942.0,1,1,0,0,1.35,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0090,test
+9207.92,1,0,0,0,2.05,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0095,test
+14333.71,1,0,0,0,3.66,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0100,test
+1505.24,1,0,0,0,0.74,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0105,test
+2604.1,1,0,0,0,3.28,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0110,test
+13913.99,1,0,0,0,1.66,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0115,test
+14379.73,1,0,0,0,2.59,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0120,test
+10224.73,1,1,0,0,6.68,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0125,test
+9466.05,1,1,0,0,2.24,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0130,test
+8133.15,1,0,0,0,12.99,1,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0135,test
+5340.85,1,0,0,0,11.03,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0140,test
+12168.15,1,0,0,0,5.53,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0145,test
+1215.91,1,0,0,0,3.64,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0150,test
+5880.89,1,1,0,0,2.65,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0155,test
+14764.61,1,0,0,0,3.28,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0160,test
+7251.38,1,0,0,0,7.26,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0165,test
+9260.13,1,0,0,0,0.93,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0170,test
+3048.31,1,0,0,0,3.28,1,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0175,test
+4060.23,0,1,0,0,0.83,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0180,test
+10376.73,1,0,0,0,3.69,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0185,test
+6419.36,1,0,0,0,2.81,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0190,test
+13663.29,1,1,0,0,4.5,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0195,test
+3371.38,1,1,0,0,3.99,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0200,test
+666.17,1,0,0,0,2.05,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0205,test
+10566.34,1,0,0,0,2.67,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0210,test
+4978.96,1,0,0,0,1.72,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0215,test
+14946.36,1,0,0,0,5.78,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0220,test
+15247.31,1,1,0,0,9.25,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0225,test
+3437.19,1,1,0,0,3.98,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0230,test
+7739.87,0,1,0,0,3.05,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0235,test
+6863.67,1,1,0,0,2.63,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0240,test
+11455.94,1,1,1,1,3.61,0,1,investment,investment platform asks for deposits,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,investment_0245,test
+2418.73,1,0,0,0,4.52,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0000,test
+743.53,1,0,0,0,0.88,1,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0005,test
+3294.88,1,0,0,0,1.87,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0010,test
+3915.06,1,0,0,0,3.18,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0015,test
+2335.39,1,0,0,0,11.18,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0020,test
+1770.96,1,0,0,1,1.31,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0025,test
+2323.76,1,0,0,0,0.67,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0030,test
+3570.17,0,0,0,0,1.05,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0035,test
+1947.88,1,0,1,0,1.21,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0040,test
+944.01,1,1,0,0,0.9,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0045,test
+1191.0,1,0,0,0,2.41,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0050,test
+3294.1,1,1,0,0,3.75,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0055,test
+678.88,1,0,0,0,0.79,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0060,test
+1578.21,1,0,0,1,2.27,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0065,test
+1664.75,1,0,0,0,2.22,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0070,test
+1561.29,1,0,0,0,2.39,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0075,test
+3056.84,1,0,0,0,2.37,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0080,test
+873.57,0,0,0,0,1.51,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0085,test
+2174.08,1,0,0,1,0.72,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0090,test
+3883.5,1,1,0,0,1.36,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0095,test
+3056.45,1,0,0,0,3.88,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0100,test
+4467.95,1,0,0,0,2.5,1,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0105,test
+94.55,1,0,0,0,3.35,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0110,test
+2009.29,1,0,0,0,0.6,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0115,test
+1810.57,1,0,0,0,3.35,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0120,test
+3853.07,1,0,0,0,1.35,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0125,test
+4172.59,1,0,0,1,1.95,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0130,test
+1851.79,1,0,0,0,1.81,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0135,test
+1395.42,1,0,0,0,5.35,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0140,test
+4175.13,1,0,0,0,1.91,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0145,test
+2923.68,1,0,0,0,1.52,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0150,test
+2030.72,1,0,0,0,5.97,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0155,test
+2647.71,1,0,0,0,3.46,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0160,test
+395.25,1,0,0,0,3.81,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0165,test
+4082.55,1,1,0,0,1.14,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0170,test
+3087.47,1,0,0,0,0.92,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0175,test
+1946.22,1,1,0,0,2.53,1,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0180,test
+3749.29,1,0,0,0,1.76,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0185,test
+266.87,1,0,0,0,1.07,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0190,test
+2395.66,1,1,0,0,1.33,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0195,test
+3749.44,1,0,0,0,0.39,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0200,test
+1040.7,1,0,0,0,2.94,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0205,test
+908.75,1,0,0,0,1.28,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0210,test
+2326.95,1,0,0,0,2.17,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0215,test
+1085.81,1,0,0,0,3.53,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0220,test
+31.15,1,0,0,0,2.8,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0225,test
+2288.58,1,0,0,0,1.3,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0230,test
+1585.51,1,1,0,0,1.14,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0235,test
+4192.03,1,0,0,0,4.41,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0240,test
+3399.84,1,1,0,0,2.73,0,1,job_task,task job requires payment to unlock commission,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,job_task_0245,test
+2422.28,1,0,0,0,1.37,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0000,test
+1371.46,1,0,0,0,2.75,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0005,test
+155.36,1,0,0,0,0.8,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0010,test
+1250.57,1,0,0,0,1.23,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0015,test
+350.58,1,1,0,0,2.75,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0020,test
+2612.85,1,0,0,0,1.39,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0025,test
+2782.08,1,0,0,0,1.58,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0030,test
+1535.8,1,0,0,0,1.22,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0035,test
+115.74,1,0,0,0,1.35,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0040,test
+209.25,1,0,0,0,1.84,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0045,test
+2619.37,1,0,0,0,0.68,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0050,test
+1281.47,1,0,0,0,3.04,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0055,test
+1039.58,1,0,0,0,1.9,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0060,test
+388.2,1,0,0,0,3.57,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0065,test
+2420.78,1,0,0,0,1.18,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0070,test
+133.71,1,0,0,0,2.35,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0075,test
+1331.5,1,0,0,0,0.77,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0080,test
+1462.03,0,0,0,0,1.34,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0085,test
+2791.87,1,1,0,0,0.73,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0090,test
+1463.63,1,1,0,0,1.75,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0095,test
+2365.19,0,0,0,0,0.43,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0100,test
+2210.51,1,0,0,0,0.9,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0105,test
+2530.48,1,0,0,0,1.25,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0110,test
+1828.64,1,0,0,0,2.55,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0115,test
+2535.43,1,1,0,0,0.58,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0120,test
+2400.21,1,0,0,0,1.34,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0125,test
+707.81,1,0,0,0,1.58,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0130,test
+1973.29,1,1,0,0,4.8,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0135,test
+2631.32,1,0,0,0,1.67,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0140,test
+2229.27,0,0,0,0,0.32,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0145,test
+2664.67,1,0,0,0,1.36,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0150,test
+2319.67,1,0,0,0,0.72,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0155,test
+2369.98,1,0,0,0,1.22,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0160,test
+2695.19,1,0,0,0,0.83,1,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0165,test
+2043.71,1,0,0,0,2.16,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0170,test
+1158.92,1,0,0,0,1.12,1,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0175,test
+1903.95,1,0,0,0,1.01,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0180,test
+308.74,1,1,0,0,2.01,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0185,test
+1851.61,1,0,1,0,1.98,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0190,test
+1103.87,1,0,0,1,0.95,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0195,test
+2203.43,1,0,0,0,2.29,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0200,test
+922.28,1,0,0,0,1.95,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0205,test
+2140.61,1,0,0,0,2.84,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0210,test
+2371.09,1,0,0,0,0.46,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0215,test
+613.04,1,0,0,0,0.49,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0220,test
+2456.46,1,0,0,0,1.15,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0225,test
+2293.69,1,0,0,0,0.72,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0230,test
+2705.12,1,0,0,0,0.59,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0235,test
+1537.08,1,0,0,0,1.48,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0240,test
+728.49,1,0,0,0,0.75,0,1,ecommerce,online seller requests deposit before delivery,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,ecommerce_0245,test
+60.1,1,1,0,0,0.45,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0000,test
+2350.08,1,1,0,0,0.89,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0005,test
+3443.64,1,1,0,0,1.95,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0010,test
+1216.49,1,1,0,0,3.59,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0015,test
+1641.36,1,1,0,0,0.59,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0020,test
+3421.27,1,1,0,0,1.63,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0025,test
+934.49,1,1,0,0,2.4,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0030,test
+2561.27,1,1,0,0,0.62,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0035,test
+4416.66,1,1,0,0,2.14,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0040,test
+1390.94,1,1,0,0,0.94,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0045,test
+1272.23,1,1,0,0,0.76,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0050,test
+120.8,1,1,0,0,2.09,1,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0055,test
+1152.12,0,0,0,0,1.61,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0060,test
+2073.29,1,1,0,0,0.82,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0065,test
+3994.62,1,1,0,0,1.81,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0070,test
+2029.93,1,1,0,0,1.5,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0075,test
+3538.61,1,1,0,0,2.23,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0080,test
+656.62,1,0,0,0,2.51,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0085,test
+2409.06,1,1,0,0,1.91,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0090,test
+4380.15,1,1,0,0,5.91,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0095,test
+2619.95,1,1,0,0,0.64,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0100,test
+2742.2,1,1,0,0,1.03,1,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0105,test
+4146.66,1,1,0,0,4.94,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0110,test
+3539.63,1,1,0,0,1.06,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0115,test
+1505.71,1,1,0,0,4.14,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0120,test
+2882.42,1,1,0,0,2.31,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0125,test
+2662.44,1,1,0,0,0.73,1,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0130,test
+4026.65,1,1,0,0,1.38,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0135,test
+2957.27,1,1,0,0,5.56,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0140,test
+3766.62,1,1,0,1,1.03,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0145,test
+1283.06,1,1,0,0,3.01,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0150,test
+3423.19,1,1,0,0,1.45,1,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0155,test
+1729.02,1,1,0,0,2.89,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0160,test
+4488.58,1,1,0,1,1.14,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0165,test
+2405.54,0,0,0,0,2.05,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0170,test
+2424.21,1,1,0,0,2.07,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0175,test
+413.05,1,1,0,0,3.46,1,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0180,test
+2413.22,1,1,0,0,3.52,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0185,test
+812.82,1,1,0,0,2.29,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0190,test
+2573.94,1,0,0,0,0.93,1,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0195,test
+4206.59,1,1,0,0,0.96,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0200,test
+3523.37,1,1,0,0,2.93,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0205,test
+3268.8,0,1,0,0,8.79,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0210,test
+3930.4,1,1,0,0,5.89,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0215,test
+620.37,1,1,0,0,0.98,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0220,test
+1322.7,1,0,0,0,1.8,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0225,test
+222.74,1,0,0,0,1.42,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0230,test
+3448.97,1,1,0,0,2.26,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0235,test
+3067.84,1,1,0,0,4.37,1,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0240,test
+1001.39,1,1,0,0,1.74,0,1,fake_friend,caller claims to be friend and needs urgent transfer,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,fake_friend_0245,test
+6953.43,1,1,0,0,2.1,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0000,test
+3542.39,1,0,0,0,0.83,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0005,test
+6226.45,1,1,0,1,2.95,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0010,test
+7378.82,1,1,1,0,0.95,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0015,test
+2912.36,1,1,0,0,1.26,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0020,test
+9985.0,0,0,0,0,2.56,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0025,test
+4884.22,1,0,0,0,2.17,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0030,test
+3991.29,1,1,0,0,1.65,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0035,test
+2907.64,1,1,0,0,9.52,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0040,test
+8652.03,1,1,0,0,5.93,1,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0045,test
+3998.67,1,0,0,0,1.39,1,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0050,test
+4256.77,1,0,0,0,1.77,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0055,test
+6659.23,1,0,0,0,3.38,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0060,test
+790.47,1,0,0,0,1.4,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0065,test
+3914.84,1,1,1,0,1.64,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0070,test
+2964.15,1,1,0,0,5.55,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0075,test
+4673.81,1,1,0,0,1.26,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0080,test
+1165.52,1,1,1,0,1.81,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0085,test
+4613.61,1,0,0,0,5.52,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0090,test
+2747.16,0,1,0,0,3.13,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0095,test
+3495.76,1,0,0,0,1.0,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0100,test
+7185.2,1,1,0,0,1.25,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0105,test
+6333.86,1,1,0,0,2.85,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0110,test
+2214.73,0,0,0,0,1.91,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0115,test
+4838.93,1,0,1,0,0.38,1,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0120,test
+3987.61,1,0,0,0,2.06,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0125,test
+862.76,0,1,1,1,3.2,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0130,test
+4895.31,1,0,0,1,2.07,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0135,test
+5693.08,0,0,0,1,5.08,1,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0140,test
+8962.11,0,0,0,0,1.36,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0145,test
+3386.24,1,0,0,0,3.48,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0150,test
+6329.98,1,1,0,0,2.12,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0155,test
+6349.31,1,1,0,0,4.58,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0160,test
+4032.56,1,1,0,0,6.39,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0165,test
+3609.64,1,0,0,1,2.75,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0170,test
+8517.77,1,1,0,1,0.37,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0175,test
+8389.76,1,0,0,0,5.7,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0180,test
+7154.94,1,1,0,0,2.35,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0185,test
+546.17,0,1,0,0,2.41,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0190,test
+5008.72,1,0,1,0,8.01,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0195,test
+299.42,0,0,0,0,0.76,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0200,test
+6871.47,1,0,0,0,1.01,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0205,test
+3298.39,1,1,0,0,3.1,1,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0210,test
+2946.64,1,0,0,0,4.0,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0215,test
+9854.09,1,0,0,0,6.84,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0220,test
+6578.51,1,0,0,0,5.32,1,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0225,test
+4297.06,1,0,0,0,2.51,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0230,test
+525.3,0,0,0,0,4.68,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0235,test
+463.07,0,0,0,0,0.39,1,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0240,test
+560.64,1,1,0,0,0.81,0,1,phishing_followup,victim instructed after suspicious link or credential theft,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,phishing_followup_0245,test
+3500.06,1,0,0,0,0.87,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0000,test
+2443.4,1,0,0,0,2.03,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0005,test
+7262.07,0,1,0,0,1.08,1,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0010,test
+77.09,1,0,0,0,7.8,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0015,test
+2277.46,1,0,0,1,2.61,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0020,test
+4473.07,1,0,0,0,2.6,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0025,test
+5633.43,1,1,0,0,3.43,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0030,test
+122.75,1,0,0,0,2.83,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0035,test
+4292.71,1,0,0,0,8.87,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0040,test
+5447.07,1,0,0,0,2.57,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0045,test
+4463.7,1,0,0,0,0.91,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0050,test
+4989.91,1,0,0,0,2.57,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0055,test
+2644.29,1,0,0,0,0.78,1,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0060,test
+7892.31,1,0,0,0,2.28,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0065,test
+5838.11,1,0,0,0,0.45,1,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0070,test
+1574.77,1,0,0,0,0.97,1,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0075,test
+6135.09,1,0,0,0,0.97,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0080,test
+3261.09,1,0,0,0,4.86,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0085,test
+1544.96,1,0,0,0,0.44,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0090,test
+4640.91,0,0,0,0,2.29,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0095,test
+1741.45,1,1,0,0,1.75,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0100,test
+7425.15,1,1,0,0,0.61,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0105,test
+3717.32,1,0,0,0,1.88,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0110,test
+2632.07,1,0,0,0,4.2,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0115,test
+5735.82,0,1,0,0,0.64,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0120,test
+7883.81,1,0,0,0,2.04,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0125,test
+4300.84,1,0,0,0,1.17,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0130,test
+2891.57,1,0,0,0,1.11,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0135,test
+4309.03,1,1,0,0,1.07,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0140,test
+5533.87,1,1,0,0,1.17,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0145,test
+3043.64,1,0,0,0,5.58,1,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0150,test
+83.56,1,0,0,0,3.25,1,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0155,test
+1129.3,1,1,0,0,4.77,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0160,test
+4694.21,1,0,0,0,1.23,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0165,test
+1989.24,1,0,0,0,2.43,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0170,test
+1488.93,1,0,0,0,1.65,1,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0175,test
+725.93,1,0,0,0,1.02,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0180,test
+6950.75,1,1,0,0,1.33,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0185,test
+1619.87,1,0,0,0,0.38,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0190,test
+350.23,1,0,0,0,3.96,1,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0195,test
+669.27,1,0,0,0,0.47,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0200,test
+4869.74,1,1,0,0,0.72,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0205,test
+1928.16,1,0,0,0,2.4,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0210,test
+4887.42,1,0,0,0,2.77,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0215,test
+2994.03,1,1,0,0,2.16,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0220,test
+2871.71,1,0,0,0,0.72,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0225,test
+7068.99,1,1,0,0,0.52,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0230,test
+2449.23,1,0,0,0,1.98,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0235,test
+3917.06,1,0,0,0,1.14,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0240,test
+4516.66,0,0,0,0,2.08,0,1,romance,online relationship requests money,SPF_2025,SYNTHETIC_RESEARCH_INSPIRED,romance_0245,test
+14808.08,1,1,0,0,2.0,1,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0000,test
+14124.2,0,1,0,0,3.23,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0005,test
+13405.89,0,1,0,0,6.86,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0010,test
+7323.76,0,1,0,0,2.44,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0015,test
+14370.65,0,1,0,0,1.91,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0020,test
+5002.97,0,0,0,0,4.21,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0025,test
+12394.7,0,1,0,0,0.75,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0030,test
+9719.08,0,1,0,0,2.5,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0035,test
+401.24,0,1,0,0,3.98,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0040,test
+5455.45,0,1,0,0,1.5,1,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0045,test
+6470.89,1,1,0,0,1.68,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0050,test
+14104.36,1,1,0,0,5.0,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0055,test
+4401.4,1,1,0,0,2.13,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0060,test
+11099.77,0,1,0,0,5.0,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0065,test
+1201.56,1,1,0,0,1.02,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0070,test
+10733.27,1,1,0,0,3.29,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0075,test
+547.26,1,1,0,0,2.28,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0080,test
+8913.65,0,0,0,0,0.9,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0085,test
+9498.37,0,1,0,0,1.29,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0090,test
+1091.39,1,0,0,0,4.75,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0095,test
+11669.88,0,1,0,0,1.43,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0100,test
+5385.55,0,1,0,0,0.66,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0105,test
+3329.57,1,1,0,0,6.07,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0110,test
+8634.8,0,1,0,0,0.74,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0115,test
+14106.65,0,0,0,0,1.51,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0120,test
+12074.77,0,1,0,0,1.36,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0125,test
+13189.01,0,1,0,0,1.33,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0130,test
+2532.29,0,1,0,0,3.04,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0135,test
+9809.02,0,1,0,0,3.47,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0140,test
+2883.69,0,1,0,0,1.38,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0145,test
+11831.08,0,1,0,0,1.57,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0150,test
+8903.32,0,0,0,0,2.47,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0155,test
+9173.54,0,1,0,0,1.65,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0160,test
+12068.67,0,1,0,0,5.68,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0165,test
+11771.65,0,1,0,0,2.96,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0170,test
+12533.94,0,1,0,0,9.65,1,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0175,test
+10443.01,1,1,0,0,1.77,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0180,test
+6865.1,0,1,0,0,1.99,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0185,test
+8459.49,0,1,0,0,2.42,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0190,test
+487.85,1,0,0,0,2.55,1,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0195,test
+10122.81,0,1,0,0,1.26,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0200,test
+8905.84,0,1,0,0,3.13,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0205,test
+6981.23,1,1,0,0,2.29,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0210,test
+7131.3,1,0,0,0,4.37,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0215,test
+8344.25,0,1,0,0,1.56,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0220,test
+13560.34,0,1,0,0,1.75,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0225,test
+12742.45,1,1,0,0,6.05,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0230,test
+10065.56,0,1,0,0,3.5,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0235,test
+14923.57,0,0,0,0,0.5,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0240,test
+11525.61,0,1,0,0,1.38,0,0,family_emergency,genuine family emergency payment,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,family_emergency_0245,test
+14711.72,1,1,0,0,1.01,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0000,test
+6666.46,1,0,0,0,3.07,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0005,test
+1434.99,1,0,0,0,2.98,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0010,test
+7357.37,1,0,0,0,3.09,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0015,test
+14803.18,0,0,0,0,6.93,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0020,test
+15361.72,0,0,0,0,2.35,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0025,test
+19386.0,0,0,0,0,1.23,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0030,test
+15328.19,1,0,0,0,5.17,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0035,test
+12084.46,0,0,0,0,3.49,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0040,test
+10542.77,1,1,0,0,5.44,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0045,test
+1984.63,1,0,0,0,3.11,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0050,test
+14839.69,1,0,0,0,2.4,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0055,test
+8093.5,0,0,0,0,12.1,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0060,test
+2306.28,1,0,0,0,2.68,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0065,test
+7233.65,0,0,0,0,3.77,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0070,test
+19825.56,0,0,0,0,4.26,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0075,test
+16821.7,0,0,0,0,0.68,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0080,test
+17601.14,0,0,0,0,1.9,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0085,test
+13528.99,1,0,0,0,4.47,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0090,test
+18746.38,1,0,0,0,2.48,1,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0095,test
+8558.75,1,0,0,0,0.51,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0100,test
+11305.14,1,0,0,0,4.78,1,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0105,test
+7576.92,1,0,0,0,1.56,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0110,test
+3596.73,1,0,0,0,2.08,1,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0115,test
+13272.96,0,0,0,0,4.07,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0120,test
+17047.75,1,0,0,0,4.75,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0125,test
+5629.66,1,1,0,0,1.95,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0130,test
+18189.81,0,1,0,0,6.98,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0135,test
+2427.46,1,0,0,0,0.97,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0140,test
+10975.67,1,0,0,0,3.98,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0145,test
+3316.21,1,0,0,0,6.89,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0150,test
+12351.13,1,0,0,0,1.11,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0155,test
+8766.19,0,1,0,0,1.96,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0160,test
+10742.16,0,0,0,0,1.68,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0165,test
+1016.59,0,0,0,0,2.33,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0170,test
+19648.46,1,0,0,0,7.91,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0175,test
+13584.74,1,0,0,0,8.56,1,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0180,test
+15879.9,1,1,0,0,1.06,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0185,test
+9963.32,0,0,0,0,4.28,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0190,test
+19345.77,1,0,1,0,4.58,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0195,test
+6906.93,0,0,0,0,2.3,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0200,test
+8888.19,1,0,0,0,3.55,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0205,test
+2261.84,1,0,0,0,3.5,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0210,test
+6811.11,1,0,0,0,5.99,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0215,test
+13674.63,0,0,0,0,2.4,1,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0220,test
+18762.67,0,0,0,0,3.85,1,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0225,test
+8541.14,1,0,0,0,4.15,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0230,test
+9121.5,0,0,0,0,7.96,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0235,test
+4258.01,1,0,0,0,2.52,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0240,test
+16754.65,0,0,0,0,3.83,0,0,legitimate_property,legitimate large purchase or rental deposit,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_property_0245,test
+989.9,1,0,0,0,0.6,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0000,test
+1246.85,1,0,0,0,2.85,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0005,test
+439.86,1,0,0,0,4.05,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0010,test
+2482.48,1,0,0,0,1.34,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0015,test
+2207.91,1,0,0,0,1.29,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0020,test
+2452.84,1,0,0,0,2.02,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0025,test
+1065.96,1,0,0,0,1.13,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0030,test
+1228.94,1,0,0,0,1.62,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0035,test
+2465.53,1,0,0,0,2.98,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0040,test
+2382.94,0,0,0,0,4.61,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0045,test
+1083.32,1,0,0,0,0.46,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0050,test
+1800.89,1,0,1,0,1.45,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0055,test
+1320.92,1,0,0,0,2.15,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0060,test
+827.65,1,0,0,0,6.44,1,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0065,test
+466.07,1,0,1,0,0.55,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0070,test
+1623.9,0,0,0,0,1.4,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0075,test
+1167.81,1,0,0,0,1.28,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0080,test
+2306.26,1,0,0,0,0.94,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0085,test
+1434.44,1,0,0,0,0.63,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0090,test
+1235.48,1,0,0,0,1.3,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0095,test
+1729.51,0,1,0,0,1.31,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0100,test
+2004.01,1,0,0,0,1.31,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0105,test
+1125.19,1,0,0,0,0.28,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0110,test
+1663.04,1,0,0,0,0.81,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0115,test
+746.27,1,0,0,0,1.69,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0120,test
+1193.35,1,0,0,0,0.95,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0125,test
+791.96,1,0,0,0,1.44,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0130,test
+1910.34,1,0,0,0,0.81,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0135,test
+899.99,1,0,1,0,3.85,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0140,test
+1918.86,1,0,0,0,2.5,1,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0145,test
+1393.65,1,0,0,0,7.5,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0150,test
+2088.29,1,0,0,0,1.03,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0155,test
+704.26,1,0,0,0,3.39,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0160,test
+1428.28,1,0,0,0,1.41,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0165,test
+1121.71,1,0,0,0,1.48,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0170,test
+1554.83,0,0,0,0,2.58,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0175,test
+23.76,1,0,0,0,2.84,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0180,test
+1237.27,1,0,0,0,4.06,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0185,test
+1352.94,1,0,0,0,3.97,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0190,test
+839.04,1,0,0,0,0.9,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0195,test
+820.14,1,0,0,0,1.6,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0200,test
+2374.63,1,1,0,0,1.77,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0205,test
+521.97,1,0,0,0,0.85,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0210,test
+305.68,1,0,0,0,2.43,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0215,test
+2345.89,1,0,0,0,1.46,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0220,test
+479.18,1,0,0,0,0.83,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0225,test
+353.66,1,0,0,0,1.44,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0230,test
+1006.98,1,0,0,0,2.19,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0235,test
+692.5,1,1,0,0,1.44,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0240,test
+367.9,1,0,0,0,0.33,0,0,legitimate_marketplace,legitimate first-time online purchase,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_marketplace_0245,test
+6596.0,1,1,0,0,5.1,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0000,test
+1005.7,0,1,0,0,8.3,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0005,test
+10026.98,0,1,0,0,1.72,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0010,test
+12800.83,1,0,0,0,9.22,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0015,test
+13341.73,1,0,0,0,1.05,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0020,test
+3163.58,1,0,0,0,1.03,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0025,test
+7455.68,0,0,0,0,4.5,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0030,test
+12375.04,0,0,0,0,1.84,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0035,test
+2927.79,0,0,0,0,1.58,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0040,test
+9113.08,1,0,0,0,0.8,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0045,test
+8663.14,1,0,0,0,2.0,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0050,test
+5825.65,1,0,0,0,1.4,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0055,test
+5935.35,1,0,0,0,0.91,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0060,test
+12432.71,1,1,0,0,2.7,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0065,test
+7014.67,1,1,0,0,2.89,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0070,test
+4937.23,1,0,0,0,4.54,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0075,test
+3977.51,1,0,0,0,3.8,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0080,test
+7573.24,1,0,0,0,3.7,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0085,test
+6889.97,1,0,0,0,2.17,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0090,test
+8414.4,1,0,0,0,4.73,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0095,test
+10220.13,1,0,0,0,1.38,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0100,test
+12682.07,1,0,0,0,4.65,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0105,test
+2040.83,1,0,0,0,4.38,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0110,test
+9197.67,0,1,0,0,2.89,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0115,test
+13487.62,1,0,0,0,5.88,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0120,test
+504.04,1,0,0,0,2.62,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0125,test
+9709.04,0,0,0,0,3.56,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0130,test
+10901.37,0,0,0,0,3.26,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0135,test
+5831.24,1,0,0,0,4.57,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0140,test
+2417.66,0,0,0,0,1.44,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0145,test
+11133.75,1,0,0,0,2.3,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0150,test
+12086.89,1,0,0,0,1.36,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0155,test
+7743.29,1,0,0,0,5.06,1,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0160,test
+8596.64,1,0,0,0,1.57,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0165,test
+13697.06,0,0,0,0,2.47,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0170,test
+12052.03,0,0,0,0,1.65,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0175,test
+9309.75,1,0,0,0,2.95,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0180,test
+12764.37,1,0,0,0,2.32,2,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0185,test
+1124.05,1,0,0,0,1.59,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0190,test
+2545.12,1,0,0,0,1.37,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0195,test
+3093.5,0,0,0,0,4.98,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0200,test
+2520.03,1,0,0,0,7.42,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0205,test
+488.5,1,1,0,0,1.38,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0210,test
+10134.17,1,0,0,0,2.89,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0215,test
+6711.37,1,1,0,0,1.44,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0220,test
+5177.93,1,0,0,0,4.87,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0225,test
+5993.66,1,0,0,0,6.96,1,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0230,test
+10626.34,1,0,0,0,2.28,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0235,test
+10060.24,0,0,0,0,5.1,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0240,test
+13066.59,1,0,0,0,5.59,0,0,legitimate_investment,authorised investment account funding,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_investment_0245,test
+1109.9,0,0,0,0,0.5,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0000,test
+1490.9,0,0,0,0,0.36,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0005,test
+509.7,0,0,0,0,2.05,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0010,test
+1373.19,0,0,0,0,0.61,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0015,test
+1553.31,1,0,0,0,1.64,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0020,test
+1211.86,0,0,0,0,0.54,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0025,test
+257.38,0,0,0,0,0.45,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0030,test
+452.07,0,0,0,0,0.98,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0035,test
+1458.68,0,0,0,0,0.65,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0040,test
+1175.16,0,0,0,0,0.62,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0045,test
+1733.64,0,0,0,0,1.18,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0050,test
+710.48,0,0,0,0,0.8,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0055,test
+603.65,0,0,0,0,1.33,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0060,test
+1181.08,1,0,0,0,0.35,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0065,test
+2021.25,0,0,0,0,1.26,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0070,test
+1001.82,0,0,0,0,0.26,1,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0075,test
+1461.02,0,1,0,0,0.5,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0080,test
+1768.34,0,0,0,0,0.68,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0085,test
+1874.42,0,0,0,0,0.75,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0090,test
+1844.31,0,0,0,0,0.62,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0095,test
+1439.77,0,0,0,0,0.57,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0100,test
+691.85,0,0,0,0,2.65,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0105,test
+199.99,0,1,0,0,0.3,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0110,test
+2231.49,1,0,0,0,0.75,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0115,test
+243.54,0,0,0,0,0.75,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0120,test
+551.44,0,1,0,0,0.41,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0125,test
+986.13,0,0,0,0,0.96,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0130,test
+992.95,0,0,0,0,1.5,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0135,test
+1972.81,0,0,0,0,1.82,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0140,test
+2051.62,0,1,0,0,1.32,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0145,test
+2357.16,0,0,0,0,0.69,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0150,test
+889.95,0,0,0,0,1.33,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0155,test
+1871.53,0,1,0,0,2.57,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0160,test
+166.92,0,0,0,0,0.65,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0165,test
+1852.11,0,0,0,0,0.58,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0170,test
+441.22,0,0,0,0,0.48,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0175,test
+1432.43,0,0,0,0,2.21,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0180,test
+1786.48,1,0,0,0,0.68,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0185,test
+1810.41,0,1,0,0,0.31,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0190,test
+731.01,0,0,0,0,0.66,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0195,test
+825.37,0,0,0,0,0.35,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0200,test
+1210.29,1,0,0,0,0.68,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0205,test
+1194.93,0,0,0,0,0.7,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0210,test
+1054.83,0,0,0,0,1.47,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0215,test
+1196.22,0,0,0,0,0.3,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0220,test
+2373.21,0,0,0,0,0.62,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0225,test
+1751.3,0,0,0,0,0.26,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0230,test
+2294.93,0,0,0,0,1.42,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0235,test
+2221.95,0,1,0,0,1.3,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0240,test
+392.63,0,0,0,0,1.33,0,0,routine_bill,recurring utilities and bill payments,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_bill_0245,test
+5386.55,0,0,0,0,1.05,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0000,test
+3317.87,0,0,0,0,0.71,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0005,test
+5419.87,0,0,0,0,0.64,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0010,test
+5672.84,0,1,0,0,1.07,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0015,test
+307.24,0,0,0,0,2.34,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0020,test
+2396.29,0,0,0,0,0.66,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0025,test
+5005.42,0,0,0,0,1.46,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0030,test
+1807.76,0,0,0,0,0.72,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0035,test
+5266.95,0,0,0,0,0.53,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0040,test
+4587.55,0,1,0,0,2.44,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0045,test
+6706.75,1,0,0,0,0.53,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0050,test
+2518.18,0,0,0,0,0.65,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0055,test
+4011.83,0,1,0,0,0.35,1,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0060,test
+4481.87,0,0,0,0,3.21,1,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0065,test
+517.69,0,0,0,0,0.39,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0070,test
+1044.79,0,1,0,0,0.22,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0075,test
+5953.69,0,1,0,0,0.76,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0080,test
+6470.63,0,0,0,0,0.67,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0085,test
+4975.42,0,0,0,0,9.19,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0090,test
+359.23,0,0,0,0,0.54,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0095,test
+2480.72,0,0,0,0,1.06,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0100,test
+4265.76,0,0,0,0,0.39,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0105,test
+6326.0,0,0,0,0,0.67,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0110,test
+5730.74,0,0,0,0,1.36,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0115,test
+4712.54,0,0,0,0,0.5,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0120,test
+256.27,0,0,0,0,0.64,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0125,test
+4484.56,0,0,0,0,1.48,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0130,test
+4683.69,0,0,0,0,0.38,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0135,test
+3261.42,0,1,0,0,0.51,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0140,test
+4512.88,0,0,0,0,0.37,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0145,test
+3515.68,1,0,0,0,1.63,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0150,test
+4692.37,0,0,0,0,1.33,1,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0155,test
+2647.91,0,0,0,0,0.69,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0160,test
+2433.48,0,0,0,0,0.59,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0165,test
+758.93,0,0,0,0,1.35,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0170,test
+84.01,0,0,0,0,1.58,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0175,test
+4293.17,0,1,0,0,0.64,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0180,test
+652.86,0,0,0,0,1.07,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0185,test
+2694.97,0,0,0,0,0.53,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0190,test
+2475.04,0,0,0,0,0.66,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0195,test
+1974.46,1,0,0,0,0.25,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0200,test
+3850.69,0,1,0,0,0.36,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0205,test
+6752.87,0,0,0,0,0.63,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0210,test
+391.09,0,1,0,0,1.51,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0215,test
+6424.08,0,0,1,0,0.79,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0220,test
+4841.08,0,0,0,0,0.52,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0225,test
+562.0,0,0,0,0,0.32,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0230,test
+826.31,0,1,0,0,0.42,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0235,test
+5651.65,0,0,1,0,0.98,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0240,test
+2548.1,0,0,0,0,0.83,0,0,routine_transfer,routine payment to known recipient,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,routine_transfer_0245,test
+2017.1,0,1,0,0,1.37,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0000,test
+1100.89,1,1,0,0,2.02,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0005,test
+2283.04,0,1,0,0,1.85,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0010,test
+696.52,0,1,0,0,3.07,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0015,test
+7525.31,1,1,0,0,0.83,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0020,test
+3165.37,0,1,0,0,0.7,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0025,test
+5451.45,0,1,0,0,1.11,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0030,test
+3305.38,1,1,0,0,1.5,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0035,test
+2278.07,0,1,0,0,1.24,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0040,test
+5837.38,0,1,0,0,0.94,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0045,test
+538.25,0,1,0,0,1.5,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0050,test
+1668.19,1,1,0,0,4.37,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0055,test
+2796.79,0,1,0,0,0.59,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0060,test
+2305.02,0,1,0,0,1.2,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0065,test
+1534.57,0,1,0,0,1.05,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0070,test
+1893.42,0,1,0,0,1.44,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0075,test
+3557.93,0,1,0,0,2.64,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0080,test
+4228.86,0,1,0,0,0.81,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0085,test
+2549.76,0,0,0,0,0.7,1,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0090,test
+2691.31,1,1,0,0,3.13,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0095,test
+2826.3,0,1,0,0,2.06,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0100,test
+3958.79,1,1,0,0,3.85,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0105,test
+798.77,0,1,0,0,2.61,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0110,test
+6009.68,0,1,0,0,0.81,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0115,test
+1635.71,0,1,0,0,2.83,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0120,test
+6289.73,0,0,0,0,1.39,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0125,test
+106.2,0,1,0,0,1.23,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0130,test
+1760.45,0,0,0,0,1.25,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0135,test
+2984.89,0,1,0,0,1.35,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0140,test
+2270.46,0,1,0,0,1.71,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0145,test
+3663.21,1,1,0,0,0.28,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0150,test
+1776.62,0,1,0,0,3.71,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0155,test
+5500.23,0,1,0,0,2.47,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0160,test
+4563.62,0,1,0,0,4.34,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0165,test
+5417.15,0,1,0,0,1.33,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0170,test
+6538.88,0,1,0,0,0.7,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0175,test
+2049.19,0,1,0,0,3.04,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0180,test
+7689.01,0,1,0,0,1.7,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0185,test
+5358.22,1,1,0,0,2.18,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0190,test
+674.83,0,1,0,0,1.29,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0195,test
+5039.76,0,1,0,0,5.3,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0200,test
+6539.57,0,1,0,0,1.89,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0205,test
+2048.16,0,1,0,0,1.36,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0210,test
+5073.01,0,0,0,0,1.75,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0215,test
+3713.76,0,1,0,0,0.85,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0220,test
+1429.25,1,1,0,0,4.11,1,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0225,test
+727.4,0,1,0,0,3.35,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0230,test
+7587.83,1,1,0,0,3.1,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0235,test
+1263.92,0,1,0,0,1.6,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0240,test
+7409.46,0,1,0,0,2.7,0,0,legitimate_call,legitimate transfer while speaking on phone,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_call_0245,test
+939.08,0,1,1,0,0.54,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0000,test
+2410.52,1,1,1,0,3.21,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0005,test
+323.94,0,1,1,0,1.51,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0010,test
+4076.89,0,1,1,0,0.51,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0015,test
+1294.12,1,0,1,0,0.76,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0020,test
+2358.24,0,0,0,0,1.11,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0025,test
+5494.51,1,1,1,0,4.09,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0030,test
+77.34,0,0,1,0,2.31,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0035,test
+2505.61,1,1,0,0,3.45,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0040,test
+3612.34,0,1,0,0,5.32,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0045,test
+1208.04,1,1,1,0,2.08,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0050,test
+2445.73,0,0,1,0,0.93,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0055,test
+4090.29,0,1,0,0,0.7,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0060,test
+2933.92,1,1,1,0,0.6,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0065,test
+3371.54,0,1,1,0,2.54,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0070,test
+4608.98,0,1,1,0,2.37,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0075,test
+991.18,0,0,1,0,2.37,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0080,test
+3353.95,1,0,1,0,1.25,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0085,test
+3831.16,0,1,1,0,1.78,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0090,test
+1638.76,0,0,0,0,3.34,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0095,test
+132.16,0,0,1,0,2.8,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0100,test
+5033.43,0,1,1,0,0.7,1,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0105,test
+3248.48,0,1,0,0,1.42,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0110,test
+599.49,1,0,1,0,1.57,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0115,test
+1724.97,1,1,1,0,0.74,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0120,test
+4400.78,0,0,1,0,3.04,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0125,test
+3987.29,0,1,0,0,3.0,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0130,test
+806.17,1,1,1,0,0.21,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0135,test
+1262.64,0,1,1,0,5.47,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0140,test
+4599.32,1,1,1,0,1.14,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0145,test
+5704.11,0,1,1,0,1.6,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0150,test
+3671.47,0,1,0,0,2.79,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0155,test
+4394.31,0,1,0,0,0.49,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0160,test
+390.55,0,1,1,0,2.01,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0165,test
+2496.73,1,1,1,0,1.3,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0170,test
+2450.31,0,1,1,0,3.26,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0175,test
+2000.55,1,1,1,0,1.96,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0180,test
+5273.36,0,1,1,0,1.07,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0185,test
+466.52,0,1,1,0,4.06,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0190,test
+2589.7,1,1,1,0,0.9,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0195,test
+3835.5,0,1,1,0,4.47,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0200,test
+1997.01,0,0,1,0,1.07,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0205,test
+214.04,0,1,1,0,4.72,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0210,test
+3821.17,1,0,0,0,0.89,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0215,test
+5150.5,1,0,1,0,0.62,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0220,test
+1185.8,1,0,1,0,7.1,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0225,test
+3664.04,0,0,1,0,2.4,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0230,test
+5853.14,0,1,1,0,1.59,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0235,test
+3009.84,1,1,0,0,2.12,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0240,test
+3566.47,0,1,0,0,2.56,0,0,legitimate_screenshare,legitimate screen sharing while reviewing finances,DESIGN_NEGATIVE,SYNTHETIC_RESEARCH_INSPIRED,legitimate_screenshare_0245,test
