@@ -3,7 +3,9 @@ import joblib
 import pandas as pd
 
 # Load the trained model and its feature names
-MODEL_PATH = Path(__file__).parent / "research_risk_model.joblib"
+ML_ROOT = Path(__file__).resolve().parents[1]
+
+MODEL_PATH = ML_ROOT / "models" / "research_risk_model.joblib"
 
 if not MODEL_PATH.exists():
     raise FileNotFoundError(

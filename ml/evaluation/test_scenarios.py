@@ -2,9 +2,10 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
-BASE = Path(__file__).parent
+ML_ROOT = Path(__file__).resolve().parents[1]
 
-saved = joblib.load(BASE / "research_risk_model.joblib")
+MODEL_PATH = ML_ROOT / "models" / "research_risk_model.joblib"
+saved = joblib.load(MODEL_PATH)
 model = saved["model"]
 features = saved["features"]
 

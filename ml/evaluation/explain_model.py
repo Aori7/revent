@@ -4,15 +4,17 @@ import pandas as pd
 
 from sklearn.inspection import permutation_importance
 
-BASE = Path(__file__).parent
+ML_ROOT = Path(__file__).resolve().parents[1]
+
+MODEL_PATH = ML_ROOT / "models" / "research_risk_model.joblib"
 
 # Load our trained model
-saved = joblib.load(BASE / "research_risk_model.joblib")
+saved = joblib.load(MODEL_PATH)
 model = saved["model"]
 features = saved["features"]
 
 # Load the held-out test dataset
-data = pd.read_csv(BASE / "transactions_test.csv")
+data = pd.read_csv(ML_ROOT / "data" / "transactions_test.csv")
 
 X_test = data[features]
 y_test = data["is_scam"]

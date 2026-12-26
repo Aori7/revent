@@ -7,3 +7,9 @@ build/
 *.log
 .DS_Store
 Thumbs.db
+
+supabase/.temp/
+supabase-schema.sql
+
+ml/.venv/
+ml/models/
