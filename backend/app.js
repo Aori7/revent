@@ -1,4 +1,3 @@
-
 require("dotenv").config();
 
 const express = require("express");
@@ -51,6 +50,12 @@ app.use("/api/banking", bankingRoutes);
 
 // E-commerce payment-review routes.
 app.use("/api/payment-review", paymentReviewRoutes);
+
+if (process.env.NODE_ENV !== "production") {
+  const mlRiskRoutes = require("./routes/mlRiskRoutes");
+
+  app.use("/api/ml", mlRiskRoutes);
+}
 
 // Existing backend homepage.
 app.get("/", (req, res) => {
