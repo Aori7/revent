@@ -36,6 +36,7 @@ import {
 } from "../utils/riskSession";
 
 import useTransactionRisk from "../hooks/useTransactionRisk";
+import { getPaynowAccount, submitPaynowTransfer } from "../services/paynowApi";
 
 import { useSimulator } from "../context/SimulatorContext";
 
@@ -221,7 +222,23 @@ export default function PaymentConfirmation() {
         return;
       }
 
-      // Preserve teammates' existing simulated payments.
+      if (draft.transferType === "paynow") {
+        const account = await getPaynowAccount();
+        const result = await submitPaynowTransfer(draft, account.account_id);
+        const completedPayment = {
+          ...draft,
+          transactionId: result.transactionId,
+        };
+        finishPayment(draft);
+        setActionError("");
+        navigate("/transfer/confirmation", {
+          replace: true,
+          state: { completedPayment },
+        });
+        return;
+      }
+
+      // Other simulated methods retain existing behaviour for now.
       setActionError("");
       setConfirmed(true);
 

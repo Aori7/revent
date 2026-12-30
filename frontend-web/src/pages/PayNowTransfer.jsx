@@ -16,7 +16,7 @@ import RecipientFamiliarity from "../components/payment/RecipientFamiliarity";
 import useTransactionRisk from "../hooks/useTransactionRisk";
 import { saveRiskAssessment } from "../utils/riskSession";
 import { saveDraft } from "../utils/demoSession";
-import { demoAccount } from "../data/demoBanking";
+import { getPaynowAccount } from "../services/paynowApi";
 import { demoRecipients } from "../utils/payNowRecipients";
 
 import "../css/paynow-transfer.css";
@@ -30,6 +30,15 @@ export default function PayNowTransfer() {
   const [amount, setAmount] = useState("");
   const [reference, setReference] = useState("");
   const [error, setError] = useState("");
+  const [bankAccount, setBankAccount] = useState(null);
+  const [balanceLoading, setBalanceLoading] = useState(true);
+  useEffect(() => {
+    let active = true;
+    getPaynowAccount().then(account => { if(active) setBankAccount(account); })
+      .catch(err => { if(active) setError(err.message); })
+      .finally(() => { if(active) setBalanceLoading(false); });
+    return () => { active = false; };
+  }, []);
 
   // Automatically retrieve the selected recipient.
   const mobile = searchParams.get("mobile") || "";
@@ -70,7 +79,8 @@ export default function PayNowTransfer() {
     Number.isFinite(value) &&
     value > 0 &&
     /^\d+(\.\d{1,2})?$/.test(amount) &&
-    value <= demoAccount.balance;
+    bankAccount !== null &&
+    value <= Number(bankAccount.balance);
 
   // Validate and assess transaction risk.
   function submit(event) {
@@ -81,7 +91,7 @@ export default function PayNowTransfer() {
       return;
     }
 
-    if (!isValidAmount) {
+    if (!isValidAmount || balanceLoading) {
       setError("Enter a valid amount within your available balance.");
       return;
     }
@@ -196,7 +206,7 @@ export default function PayNowTransfer() {
                 />
               </div>
 
-              {value > demoAccount.balance && (
+              {bankAccount && value > Number(bankAccount.balance) && (
                 <p className="paynow-error" role="alert">
                   Amount exceeds your available balance.
                 </p>
@@ -215,7 +225,7 @@ export default function PayNowTransfer() {
 
                 <strong>
                   SGD{" "}
-                  {Number(demoAccount.balance).toLocaleString("en-SG", {
+                  {Number(bankAccount?.balance ?? 0).toLocaleString("en-SG", {
                     minimumFractionDigits: 2,
                     maximumFractionDigits: 2,
                   })}
@@ -247,7 +257,7 @@ export default function PayNowTransfer() {
             <button
               className="pn-primary"
               type="submit"
-              disabled={!isValidAmount}
+              disabled={!isValidAmount || balanceLoading}
             >
               Continue
               <ArrowRight size={18} />

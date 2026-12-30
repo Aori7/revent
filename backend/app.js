@@ -45,6 +45,10 @@ const chatbotLimiter = rateLimit({
 // Authentication routes.
 app.use("/api/auth", authRoutes);
 
+if (process.env.NODE_ENV !== "production") {
+     app.use("/api/paynow", require("./routes/paynowRoutes"));
+}
+
 // Banking routes.
 app.use("/api/banking", bankingRoutes);
 if (process.env.NODE_ENV !== "production") {

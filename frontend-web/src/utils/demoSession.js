@@ -47,8 +47,10 @@ function owned(record) {
 }
 
 export function validPayment(draft) {
-  const maximumAmount =
-    draft?.transferType === "ecommerce"
+  // PayNow funds are checked against the live account by the server.
+  const maximumAmount = draft?.transferType === "paynow"
+    ? 100000
+    : draft?.transferType === "ecommerce"
       ? 1000000
       : demoAccount.balance;
 
@@ -171,7 +173,9 @@ export function saveDraft(form) {
 
     customerId: currentUserId(),
 
-    id: old?.id || crypto.randomUUID(),
+    id: form.transferType === "paynow" && changed
+      ? crypto.randomUUID()
+      : old?.id || crypto.randomUUID(),
 
     // A new version ensures the backend also resets
     // the previous review and questionnaire answers.
