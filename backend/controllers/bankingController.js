@@ -68,6 +68,7 @@ async function getOverview(req, res) {
       return res.json({
         accounts: [],
         recentTransactions: [],
+        simulatorMovements: [],
       });
     }
 
@@ -90,11 +91,22 @@ async function getOverview(req, res) {
       );
     }
 
+    const movementsResult = await supabase
+      .from("simulator_money_movements")
+      .select("id,account_id,amount,direction,description,created_at")
+      .eq("user_id", userId)
+      .in("account_id", accounts.map((account) => account.account_id))
+      .order("created_at", { ascending: false })
+      .limit(50);
+
+    if (movementsResult.error) {
+      return handleDatabaseError(res, movementsResult.error, "simulator-movements");
+    }
+
     return res.json({
       accounts,
-      recentTransactions: (transactionsResult.data || []).map(
-        removeOwnershipFields
-      ),
+      recentTransactions: (transactionsResult.data || []).map(removeOwnershipFields),
+      simulatorMovements: movementsResult.data || [],
     });
   } catch (error) {
     return handleDatabaseError(res, error, "overview");

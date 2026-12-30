@@ -1,32 +1,35 @@
-
-import { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
-import {
-  ArrowRight,
-  CircleAlert,
-  RefreshCcw,
-  ShieldCheck,
-} from "lucide-react";
-
+import { useCallback, useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import { ArrowRight, RefreshCcw, ShieldCheck } from "lucide-react";
 import AccountCard from "../components/dashboard/AccountCard";
 import RecentTransactions from "../components/dashboard/RecentTransactions";
-import { demoAccount, demoTransactions } from "../data/demoBanking";
+import { bankingRequest } from "../hooks/useBankingTransactions";
 import "../css/banking-flow.css";
 
-function Accounts() {
-  const [params, setParams] = useSearchParams();
-  const demoMode = params.get("demo") || "normal";
+export default function Accounts() {
+  const [accounts, setAccounts] = useState([]);
   const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setLoading(false), 250);
-    return () => clearTimeout(timer);
-  }, [demoMode]);
-
-  const changeMode = (value) => {
+  const [error, setError] = useState("");
+  const load = useCallback(async (signal) => {
     setLoading(true);
-    setParams(value === "normal" ? {} : { demo: value });
-  };
+    setError("");
+    try {
+      const data = await bankingRequest("/overview", signal);
+      if (!Array.isArray(data.accounts)) throw new Error("Invalid accounts response.");
+      if (!signal?.aborted) setAccounts(data.accounts);
+    } catch (err) {
+      if (!signal?.aborted) setError(err.message);
+    } finally {
+      if (!signal?.aborted) setLoading(false);
+    }
+  }, []);
+  useEffect(() => {
+    const controller = new AbortController();
+    load(controller.signal);
+    const refresh = () => load(controller.signal);
+    window.addEventListener("focus", refresh);
+    return () => { controller.abort(); window.removeEventListener("focus", refresh); };
+  }, [load]);
 
   return (
     <main className="flow-page">
@@ -35,92 +38,37 @@ function Accounts() {
           <div>
             <span className="flow-eyebrow">EVERYDAY BANKING</span>
             <h1>My Accounts</h1>
-            <p>
-              View your account balance and recent transactions.
-            </p>
+            <p>Balances retrieved securely from your REVENT account.</p>
           </div>
-
-          <Link
-            to="/transfer"
-            className="flow-button flow-button-primary"
-          >
+          <Link to="/transfer" className="flow-button flow-button-primary">
             Make a payment <ArrowRight size={18} />
           </Link>
         </div>
-
-        <div className="flow-demo-bar">
-          <span>Prototype preview · Simulated account data</span>
-
-          <label htmlFor="account-demo-mode">
-            Preview state
-          </label>
-
-          <select
-            id="account-demo-mode"
-            value={demoMode}
-            onChange={(e) => changeMode(e.target.value)}
-          >
-            <option value="normal">Normal</option>
-            <option value="empty">Empty</option>
-            <option value="error">Error</option>
-          </select>
-        </div>
-
-        {loading ? (
-          <div className="flow-panel flow-message" role="status">
-            <div className="flow-loader" />
-            Loading account details...
-          </div>
-        ) : demoMode === "error" ? (
-          <div className="flow-panel flow-message" role="alert">
-            <CircleAlert size={34} />
-            <h2>Unable to load your account</h2>
-            <p>
-              There was a problem retrieving your details
-              in this demo scenario.
-            </p>
-
-            <button
-              type="button"
-              className="flow-button flow-button-primary"
-              onClick={() => changeMode("normal")}
-            >
-              <RefreshCcw size={18} /> Try again
-            </button>
-          </div>
-        ) : demoMode === "empty" ? (
-          <div className="flow-panel flow-message">
-            <h2>No account activity to show</h2>
-            <p>
-              This demo shows how the screen behaves
-              when account data is unavailable.
-            </p>
-
-            <button
-              type="button"
-              className="flow-button flow-button-secondary"
-              onClick={() => changeMode("normal")}
-            >
-              Back to demo account
-            </button>
-          </div>
-        ) : (
+        <button type="button" className="flow-button flow-button-secondary" onClick={() => load()}>
+          <RefreshCcw size={18} /> Refresh balances
+        </button>
+        {loading && <div className="flow-panel flow-message" role="status">Loading account details...</div>}
+        {!loading && error && <div className="flow-panel flow-message" role="alert">{error}</div>}
+        {!loading && !error && accounts.length === 0 && (
+          <div className="flow-panel flow-message">No bank account is linked to your profile yet.</div>
+        )}
+        {!loading && !error && accounts.length > 0 && (
           <div className="flow-accounts-grid">
             <div>
-              <AccountCard account={demoAccount} />
-
-              <div className="flow-trust-note">
-                <ShieldCheck size={19} />
-                Your account number is masked for privacy.
-              </div>
+              {accounts.map((row) => (
+                <AccountCard key={row.account_id} account={{
+                  type: row.account_type || "Savings Account",
+                  accountNumber: String(row.account_number || ""),
+                  balance: Number(row.balance),
+                  lockedAmount: 0,
+                }} />
+              ))}
+              <div className="flow-trust-note"><ShieldCheck size={19} />Your account number is masked for privacy.</div>
             </div>
-
-            <RecentTransactions transactions={demoTransactions} />
+            <RecentTransactions />
           </div>
         )}
       </div>
     </main>
   );
 }
-
-export default Accounts;
