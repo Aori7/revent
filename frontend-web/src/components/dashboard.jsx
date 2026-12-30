@@ -21,6 +21,11 @@ function Dashboard() {
     useState("");
 
   const [retry, setRetry] = useState(0);
+  useEffect(() => {
+    const refresh = () => setRetry(n => n + 1);
+    window.addEventListener('revent-balance-updated', refresh);
+    return () => window.removeEventListener('revent-balance-updated', refresh);
+  }, []);
 
   // Retrieve the actual account balance from Supabase.
   useEffect(() => {

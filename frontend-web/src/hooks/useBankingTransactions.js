@@ -135,6 +135,8 @@ export default function useBankingTransactions() {
   const [databaseTransactions, setDatabaseTransactions] =
     useState([]);
 
+  const [simulatorTransactions, setSimulatorTransactions] = useState([]);
+
   const [localTransactions, setLocalTransactions] =
     useState(() => getTransactions());
 
@@ -176,8 +178,30 @@ export default function useBankingTransactions() {
             )
             .map(mapBankingTransaction);
 
+        const movements = (data.simulatorMovements || []).map((row) => {
+          const date = new Date(row.created_at);
+          const valid = Number.isFinite(date.getTime());
+          const credit = row.direction === "CREDIT";
+          return {
+            id: `giro-${row.id}`,
+            accountId: row.account_id,
+            name: credit ? "Simulated GIRO Credit" : "Simulated GIRO Debit",
+            type: credit ? "GIRO Credit" : "GIRO Debit",
+            amount: (credit ? 1 : -1) * Number(row.amount),
+            currency: "SGD",
+            icon: credit ? "incoming" : "transfer",
+            date: valid ? date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Singapore" }) : "Date unavailable",
+            time: valid ? date.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Singapore" }) : "Time unavailable",
+            createdAt: valid ? date.toISOString() : null,
+            status: "Completed",
+            reference: `SIM-GIRO-${row.id}`,
+            description: row.description,
+            source: "simulator-database",
+          };
+        });
         if (!controller.signal.aborted) {
           setDatabaseTransactions(completed);
+          setSimulatorTransactions(movements);
         }
       } catch (err) {
         if (!controller.signal.aborted) {
@@ -205,6 +229,7 @@ export default function useBankingTransactions() {
 
   const transactions = [
     ...databaseTransactions,
+    ...simulatorTransactions,
 
     ...localTransactions.filter(
       (item) =>

@@ -47,6 +47,9 @@ app.use("/api/auth", authRoutes);
 
 // Banking routes.
 app.use("/api/banking", bankingRoutes);
+if (process.env.NODE_ENV !== "production") {
+  app.use("/api/simulator", require("./routes/simulatorMoneyRoutes"));
+}
 
 // E-commerce payment-review routes.
 app.use("/api/payment-review", paymentReviewRoutes);
