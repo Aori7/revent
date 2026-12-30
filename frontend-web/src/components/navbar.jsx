@@ -1,3 +1,4 @@
+import useCurrentUser from "../hooks/useCurrentUser";
 import "../css/nav/navbar.css";
 import ReventLogo from "./ReventLogo.jsx";
 import RiriHead from "../assets/riri/idle-head.png";
@@ -15,6 +16,7 @@ import { logoutCustomer } from "../services/authApi";
 
 function Navbar() {
   const navigate = useNavigate();
+  const { firstName, initial } = useCurrentUser();
 
   const handleLogout = async () => {
     const token = sessionStorage.getItem("reventAccessToken");
@@ -75,8 +77,8 @@ function Navbar() {
           </button>
 
           <button className="navbar-profile" type="button">
-            <span className="navbar-avatar">K</span>
-            <span>Kiki</span>
+            <span className="navbar-avatar">{initial}</span>
+            <span>{firstName || "Account"}</span>
             <ChevronDown size={15} />
           </button>
 

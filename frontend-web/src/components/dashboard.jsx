@@ -1,3 +1,4 @@
+import useCurrentUser from "../hooks/useCurrentUser";
 import { useEffect, useState } from "react";
 
 import WelcomeBanner from "../components/dashboard/WelcomeBanner";
@@ -15,6 +16,7 @@ import RewardsCard from "./dashboard/RewardsCard";
 import ReportRecipientCard from "./dashboard/ReportRecipientCard";
 
 function Dashboard() {
+  const { firstName } = useCurrentUser();
   const [account, setAccount] = useState(null);
 
   const [accountError, setAccountError] =
@@ -100,7 +102,7 @@ function Dashboard() {
     <main className="dashboard">
 
       {/* Full-width welcome banner */}
-      <WelcomeBanner name="Kiki" />
+      <WelcomeBanner name={firstName || "there"} />
 
       {/* Padded dashboard content */}
       <div className="dashboard-content">
